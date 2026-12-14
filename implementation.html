@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Awesome Recursive Self-Improvement</title><style>body{margin:0;color:#1f2328;font:16px/1.65 system-ui,sans-serif}main{max-width:1160px;margin:24px auto;padding:24px}h1,h2{border-bottom:1px solid #d1d9e0}a{color:#0969da}table{border-collapse:collapse;display:block;overflow:auto}th,td{border:1px solid #d1d9e0;padding:8px 12px}tr:nth-child(2n){background:#f6f8fa}</style><style id="paper-figure-theme">
+:root{--fg:#202124;--blue:#0969DA;--soft:#fff}body{background:#fff!important;color:#202124!important}main{max-width:1060px;margin:32px auto 60px;padding:28px 42px;border:0!important;border-radius:0!important;box-shadow:none!important;background:#fff!important}h1,h2,h3,h4,h5,h6{color:#202124!important;border:0!important;box-shadow:none!important}a,a:visited,a strong,a b{color:#0969DA!important}p,li,small,.muted,.venue,.summary,.notes,.method-name,.group-count,.group-intro,.lead,.result{color:#202124}figure.paper-figure{display:block;margin:32px 0;padding:0;border:0!important;border-radius:0!important;box-shadow:none!important;background:transparent!important;break-inside:avoid}figure.paper-figure img{display:block;max-width:100%;width:auto;height:auto;margin:0 auto;border:0!important;border-radius:0!important;box-shadow:none!important;background:transparent!important}.figure-caption{font-size:14px;line-height:1.8;margin:14px 0 6px}.figure-credit{font-size:12px;margin:0 0 26px}.figure-credit a{color:#0969DA}.research-resources{margin:24px 0;font-size:14px;padding:0;border:0;background:transparent}.filter,.toolbar,.no-result,blockquote,.footer,.entry,.paper-group h3{border:0!important;border-radius:0!important;box-shadow:none!important;background:transparent!important}.filter{padding:0}blockquote{padding-left:0}code{background:transparent;border:0;border-radius:0}h1,h2{padding-bottom:0}.badge b,.badge span{background:transparent!important;color:#202124!important}.badge{border-radius:0}table{border-collapse:collapse}th,td{border-color:#d1d9e0}tr:nth-child(even){background:#fff}@media(max-width:700px){main{margin:0;padding:24px 18px;max-width:100%}.paper-figure{margin:26px 0}img{max-width:100%}.toolbar{max-width:100%}input,select{max-width:100%}}
+</style></head><body><main><h1 id="作者实现">作者实现</h1>
+<p><a href="README.html">返回论文目录</a></p>
+<p>源码入口指向作者实现；固定commit用于定位版本差异。模型、数据、后端服务与许可按作者项目配置，研究结果与工程复现分别判断。</p>
+<table>
+<thead>
+<tr>
+  <th>工作</th>
+  <th>作者实现 / 固定版本</th>
+  <th>源码导航</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="https://arxiv.org/abs/2203.14465">STaR</a></td>
+  <td><a href="https://github.com/ezelikman/STaR">Code</a> · <a href="https://github.com/ezelikman/STaR/tree/6ffd3c4743da6c7a7369834c434359d9f7e0ac38">6ffd3c4743</a></td>
+  <td>iteration_train及JAX训练/推理/数据生成程序；基于mesh-transformer-jax，TPU与权重另配。 · <a href="https://github.com/ezelikman/STaR/blob/6ffd3c4743da6c7a7369834c434359d9f7e0ac38/device_inference.py">device_inference.py</a> / <a href="https://github.com/ezelikman/STaR/blob/6ffd3c4743da6c7a7369834c434359d9f7e0ac38/device_train.py">device_train.py</a> / <a href="https://github.com/ezelikman/STaR/blob/6ffd3c4743da6c7a7369834c434359d9f7e0ac38/eval_harness.py">eval_harness.py</a> / <a href="https://github.com/ezelikman/STaR/blob/6ffd3c4743da6c7a7369834c434359d9f7e0ac38/iteration_train.py">iteration_train.py</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2303.11366">Reflexion</a></td>
+  <td><a href="https://github.com/noahshinn/reflexion">Code</a> · <a href="https://github.com/noahshinn/reflexion/tree/218cf0ef1df84b05ce379dd4a8e47f17766733a0">218cf0ef1d</a></td>
+  <td>ALFWorld、Hotpot和编程实验及日志；旧论文地址已迁移，复用作者仓库快照。 · <a href="https://github.com/noahshinn/reflexion/blob/218cf0ef1df84b05ce379dd4a8e47f17766733a0/alfworld_runs/main.py">alfworld_runs/main.py</a> / <a href="https://github.com/noahshinn/reflexion/blob/218cf0ef1df84b05ce379dd4a8e47f17766733a0/alfworld_runs/run_reflexion.sh">alfworld_runs/run_reflexion.sh</a> / <a href="https://github.com/noahshinn/reflexion/blob/218cf0ef1df84b05ce379dd4a8e47f17766733a0/alfworld_runs/run_simple.sh">alfworld_runs/run_simple.sh</a> / <a href="https://github.com/noahshinn/reflexion/blob/218cf0ef1df84b05ce379dd4a8e47f17766733a0/programming_runs/evaluate_leet_results.py">programming_runs/evaluate_leet_results.py</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2305.16291">Voyager</a></td>
+  <td><a href="https://github.com/MineDojo/Voyager">Code</a> · <a href="https://github.com/MineDojo/Voyager/tree/55e45a880755d0c8c66ca7fb5fe7962ac8974f89">55e45a8807</a></td>
+  <td>自动课程、技能库、交互程序与示例技能；Minecraft和模型API另配，复用已有快照。 · <a href="https://github.com/MineDojo/Voyager/blob/55e45a880755d0c8c66ca7fb5fe7962ac8974f89/voyager/env/mineflayer/mineflayer-collectblock/examples/storageBot.js">voyager/env/mineflayer/mineflayer-collectblock/examples/storageBot.js</a> / <a href="https://github.com/MineDojo/Voyager/blob/55e45a880755d0c8c66ca7fb5fe7962ac8974f89/setup.py">setup.py</a> / <a href="https://github.com/MineDojo/Voyager/blob/55e45a880755d0c8c66ca7fb5fe7962ac8974f89/voyager/__init__.py">voyager/<strong>init</strong>.py</a> / <a href="https://github.com/MineDojo/Voyager/blob/55e45a880755d0c8c66ca7fb5fe7962ac8974f89/voyager/voyager.py">voyager/voyager.py</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2310.02304">STOP</a></td>
+  <td><a href="https://github.com/microsoft/stop">Code</a> · <a href="https://github.com/microsoft/stop/tree/0d6780c54306b2486dd36e9c4ae9b49aceb27ea4">0d6780c543</a></td>
+  <td>种子/改进器、模型封装及多下游utility、迁移评估 · <a href="https://github.com/microsoft/stop/blob/0d6780c54306b2486dd36e9c4ae9b49aceb27ea4/eval_improver.py">eval_improver.py</a> / <a href="https://github.com/microsoft/stop/blob/0d6780c54306b2486dd36e9c4ae9b49aceb27ea4/run_improver.py">run_improver.py</a> / <a href="https://github.com/microsoft/stop/blob/0d6780c54306b2486dd36e9c4ae9b49aceb27ea4/tasks/meta_optimization/transfer_eval.py">tasks/meta_optimization/transfer_eval.py</a> / <a href="https://github.com/microsoft/stop/blob/0d6780c54306b2486dd36e9c4ae9b49aceb27ea4/config.py">config.py</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2505.03335">Absolute Zero Reasoner</a></td>
+  <td><a href="https://github.com/LeapLabTHU/Absolute-Zero-Reasoner">Code</a></td>
+  <td></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2505.14970">Self-Evolving Curriculum</a></td>
+  <td><a href="https://github.com/ServiceNow/sec">Code</a></td>
+  <td></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2505.22954">Darwin Gödel Machine</a></td>
+  <td><a href="https://github.com/jennyzzt/dgm">Code</a> · <a href="https://github.com/jennyzzt/dgm/tree/a565fd2d1dca504ef5104a7cc0f3bdc4ab9b4fd2">a565fd2d1d</a></td>
+  <td>编码agent、档案搜索、SWE/Polyglot及基线程序；依赖外部模型API、Docker和基准资产。 · <a href="https://github.com/jennyzzt/dgm/blob/a565fd2d1dca504ef5104a7cc0f3bdc4ab9b4fd2/polyglot/run_evaluation.py">polyglot/run_evaluation.py</a> / <a href="https://github.com/jennyzzt/dgm/blob/a565fd2d1dca504ef5104a7cc0f3bdc4ab9b4fd2/initial/logs/run_evaluation/initial_0/initial_0/django__django-10880/eval.sh">initial/logs/run_evaluation/initial_0/initial_0/django__django-10880/eval.sh</a> / <a href="https://github.com/jennyzzt/dgm/blob/a565fd2d1dca504ef5104a7cc0f3bdc4ab9b4fd2/initial/logs/run_evaluation/initial_0/initial_0/django__django-10973/eval.sh">initial/logs/run_evaluation/initial_0/initial_0/django__django-10973/eval.sh</a> / <a href="https://github.com/jennyzzt/dgm/blob/a565fd2d1dca504ef5104a7cc0f3bdc4ab9b4fd2/initial/logs/run_evaluation/initial_0/initial_0/django__django-10999/eval.sh">initial/logs/run_evaluation/initial_0/initial_0/django__django-10999/eval.sh</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2508.05004">R-Zero</a></td>
+  <td><a href="https://github.com/Chengsong-Huang/R-Zero">Code</a> · <a href="https://github.com/Chengsong-Huang/R-Zero/tree/5699329d018d79535b7910abdedf5a6eebf355fd">5699329d01</a></td>
+  <td>挑战器/solver训练配置、数据生成、奖励与评价代码 · <a href="https://github.com/Chengsong-Huang/R-Zero/blob/5699329d018d79535b7910abdedf5a6eebf355fd/verl/trainer/main.py">verl/trainer/main.py</a> / <a href="https://github.com/Chengsong-Huang/R-Zero/blob/5699329d018d79535b7910abdedf5a6eebf355fd/evaluation/datasets_loader.py">evaluation/datasets_loader.py</a> / <a href="https://github.com/Chengsong-Huang/R-Zero/blob/5699329d018d79535b7910abdedf5a6eebf355fd/evaluation/eval_bbeh.py">evaluation/eval_bbeh.py</a> / <a href="https://github.com/Chengsong-Huang/R-Zero/blob/5699329d018d79535b7910abdedf5a6eebf355fd/evaluation/eval_mmlupro.py">evaluation/eval_mmlupro.py</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2510.21614">Huxley–Gödel Machine</a></td>
+  <td><a href="https://github.com/metauto-ai/HGM">Code</a> · <a href="https://github.com/metauto-ai/HGM/tree/013872d95da978483f5b540e531db063d23890da">013872d95d</a></td>
+  <td>谱系调度/自改agent与SWE/Polyglot接口 · <a href="https://github.com/metauto-ai/HGM/blob/013872d95da978483f5b540e531db063d23890da/polyglot/run_evaluation.py">polyglot/run_evaluation.py</a> / <a href="https://github.com/metauto-ai/HGM/blob/013872d95da978483f5b540e531db063d23890da/evaluate_agent.py">evaluate_agent.py</a> / <a href="https://github.com/metauto-ai/HGM/blob/013872d95da978483f5b540e531db063d23890da/utils/eval_utils.py">utils/eval_utils.py</a> / <a href="https://github.com/metauto-ai/HGM/blob/013872d95da978483f5b540e531db063d23890da/best_agent/utils/eval_utils.py">best_agent/utils/eval_utils.py</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2511.16043">Agent0</a></td>
+  <td><a href="https://github.com/aiming-lab/Agent0">Code</a> · <a href="https://github.com/aiming-lab/Agent0/tree/f775b5101e62fe92976831adf4a21a38fcc0a767">f775b5101e</a></td>
+  <td>Agent0课程/执行器RL与VeRL工具脚本；当前总库还含Agent0-VL，不将其结果倒填Agent0。 · <a href="https://github.com/aiming-lab/Agent0/blob/f775b5101e62fe92976831adf4a21a38fcc0a767/Agent0-VL/verl/trainer/main_eval.py">Agent0-VL/verl/trainer/main_eval.py</a> / <a href="https://github.com/aiming-lab/Agent0/blob/f775b5101e62fe92976831adf4a21a38fcc0a767/Agent0/executor_train/verl/recipe/r1/main_eval.py">Agent0/executor_train/verl/recipe/r1/main_eval.py</a> / <a href="https://github.com/aiming-lab/Agent0/blob/f775b5101e62fe92976831adf4a21a38fcc0a767/Agent0/executor_train/verl/verl/trainer/main_eval.py">Agent0/executor_train/verl/verl/trainer/main_eval.py</a> / <a href="https://github.com/aiming-lab/Agent0/blob/f775b5101e62fe92976831adf4a21a38fcc0a767/Agent0/executor_train/verl_tool/servers/tools/search_retrieval.py">Agent0/executor_train/verl_tool/servers/tools/search_retrieval.py</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2601.03509">Programmatic Skill Networks</a></td>
+  <td><a href="https://github.com/evolving-skill-networks/psn">Code</a> · <a href="https://github.com/evolving-skill-networks/psn/tree/6cf5651860837a92add436e165a1c24e5c77c436">6cf5651860</a></td>
+  <td>Python技能图/反思修补、Mineflayer JS及Minecraft环境接口 · <a href="https://github.com/evolving-skill-networks/psn/blob/6cf5651860837a92add436e165a1c24e5c77c436/skillnet/agents/skill_graph/_impl/mixins/skill_retrieval.py">skillnet/agents/skill_graph/_impl/mixins/skill_retrieval.py</a> / <a href="https://github.com/evolving-skill-networks/psn/blob/6cf5651860837a92add436e165a1c24e5c77c436/skillnet/domains/minecraft/action_space/env/mineflayer/mineflayer-collectblock/examples/storageBot.js">skillnet/domains/minecraft/action_space/env/mineflayer/mineflayer-collectblock/examples/storageBot.js</a> / <a href="https://github.com/evolving-skill-networks/psn/blob/6cf5651860837a92add436e165a1c24e5c77c436/installation/run_fabric_server.sh">installation/run_fabric_server.sh</a> / <a href="https://github.com/evolving-skill-networks/psn/blob/6cf5651860837a92add436e165a1c24e5c77c436/skillnet/__main__.py">skillnet/<strong>main</strong>.py</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2602.02474">MemSkill</a></td>
+  <td><a href="https://github.com/ViktorAxelsen/MemSkill">Code</a> · <a href="https://github.com/ViktorAxelsen/MemSkill/tree/f65b797338033f4f9c34822f1810f9c2747e6022">f65b797338</a></td>
+  <td>作者入口包含ALFWorld、HotpotQA、LoCoMo和LongMemEval评估脚本；训练与运行依赖遵循项目配置。 · <a href="https://github.com/ViktorAxelsen/MemSkill/blob/f65b797338033f4f9c34822f1810f9c2747e6022/eval_alfworld.sh">eval_alfworld.sh</a> / <a href="https://github.com/ViktorAxelsen/MemSkill/blob/f65b797338033f4f9c34822f1810f9c2747e6022/eval_hp.sh">eval_hp.sh</a> / <a href="https://github.com/ViktorAxelsen/MemSkill/blob/f65b797338033f4f9c34822f1810f9c2747e6022/eval_locomo.sh">eval_locomo.sh</a> / <a href="https://github.com/ViktorAxelsen/MemSkill/blob/f65b797338033f4f9c34822f1810f9c2747e6022/eval_longmemeval.sh">eval_longmemeval.sh</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2602.04837">Group-Evolving Agents</a></td>
+  <td><a href="https://github.com/UCSB-AI/GEA">Code</a> · <a href="https://github.com/UCSB-AI/GEA/tree/d185edffd1f9fbd2297f4de8c6c9f94547448b6d">d185edffd1</a></td>
+  <td>群选择/反思/代码编辑与SWE/Polyglot评价适配；API、Docker及外部基准需另配。 · <a href="https://github.com/UCSB-AI/GEA/blob/d185edffd1f9fbd2297f4de8c6c9f94547448b6d/polyglot/run_evaluation.py">polyglot/run_evaluation.py</a> / <a href="https://github.com/UCSB-AI/GEA/blob/d185edffd1f9fbd2297f4de8c6c9f94547448b6d/initial/logs/run_evaluation/initial_0/initial_0/django__django-10880/eval.sh">initial/logs/run_evaluation/initial_0/initial_0/django__django-10880/eval.sh</a> / <a href="https://github.com/UCSB-AI/GEA/blob/d185edffd1f9fbd2297f4de8c6c9f94547448b6d/initial/logs/run_evaluation/initial_0/initial_0/django__django-10973/eval.sh">initial/logs/run_evaluation/initial_0/initial_0/django__django-10973/eval.sh</a> / <a href="https://github.com/UCSB-AI/GEA/blob/d185edffd1f9fbd2297f4de8c6c9f94547448b6d/initial/logs/run_evaluation/initial_0/initial_0/django__django-10999/eval.sh">initial/logs/run_evaluation/initial_0/initial_0/django__django-10999/eval.sh</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2602.08234">SkillRL</a></td>
+  <td><a href="https://github.com/aiming-lab/SkillRL">Code</a> · <a href="https://github.com/aiming-lab/SkillRL/tree/4d984d455b9b02f0bad283cbe9ab3d66a7e5b89d">4d984d455b</a></td>
+  <td>复用固定commit的GRPO训练、技能更新、SFT样本生成及ALF/Web/search接口 · <a href="https://github.com/aiming-lab/SkillRL/blob/4d984d455b9b02f0bad283cbe9ab3d66a7e5b89d/verl/trainer/main_eval.py">verl/trainer/main_eval.py</a> / <a href="https://github.com/aiming-lab/SkillRL/blob/4d984d455b9b02f0bad283cbe9ab3d66a7e5b89d/agent_system/memory/retrieval_memory.py">agent_system/memory/retrieval_memory.py</a> / <a href="https://github.com/aiming-lab/SkillRL/blob/4d984d455b9b02f0bad283cbe9ab3d66a7e5b89d/examples/dapo_trainer/run_alfworld.sh">examples/dapo_trainer/run_alfworld.sh</a> / <a href="https://github.com/aiming-lab/SkillRL/blob/4d984d455b9b02f0bad283cbe9ab3d66a7e5b89d/examples/dapo_trainer/run_webshop.sh">examples/dapo_trainer/run_webshop.sh</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2602.23413">EvoX</a></td>
+  <td><a href="https://github.com/skydiscover-ai/skydiscover">Code</a> · <a href="https://github.com/skydiscover-ai/skydiscover/tree/0d932b690670a7e544388ad362e9876c8bd256a0">0d932b6906</a></td>
+  <td>较广SkyDiscover框架内已见EvoX controller/database/context_builder/config及评测接口，不把SkySynth等额外模块当论文全部实验复现。 · <a href="https://github.com/skydiscover-ai/skydiscover/blob/0d932b690670a7e544388ad362e9876c8bd256a0/benchmarks/frontier-cs-eval/run_all_frontiercs.py">benchmarks/frontier-cs-eval/run_all_frontiercs.py</a> / <a href="https://github.com/skydiscover-ai/skydiscover/blob/0d932b690670a7e544388ad362e9876c8bd256a0/benchmarks/frontier-cs-eval/run_best_programs_frontiercs.py">benchmarks/frontier-cs-eval/run_best_programs_frontiercs.py</a> / <a href="https://github.com/skydiscover-ai/skydiscover/blob/0d932b690670a7e544388ad362e9876c8bd256a0/skydiscover/synthesize/examples/inference-engine/evaluator/benchmark.py">skydiscover/synthesize/examples/inference-engine/evaluator/benchmark.py</a> / <a href="https://github.com/skydiscover-ai/skydiscover/blob/0d932b690670a7e544388ad362e9876c8bd256a0/skydiscover/synthesize/examples/llm-router/evaluator/benchmark/baseline/train_generic.py">skydiscover/synthesize/examples/llm-router/evaluator/benchmark/baseline/train_generic.py</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2603.02766">EvoSkill</a></td>
+  <td><a href="https://github.com/sentient-agi/EvoSkill">Code</a> · <a href="https://github.com/sentient-agi/EvoSkill/tree/36f6f04952293d7054145550c2b9f0b0411bff1c">36f6f04952</a></td>
+  <td>作者入口包含ALFWorld、HotpotQA、LoCoMo和LongMemEval评估脚本；训练与运行依赖遵循项目配置。 · <a href="https://github.com/sentient-agi/EvoSkill/blob/36f6f04952293d7054145550c2b9f0b0411bff1c/scripts/run_eval.py">scripts/run_eval.py</a> / <a href="https://github.com/sentient-agi/EvoSkill/blob/36f6f04952293d7054145550c2b9f0b0411bff1c/scripts/run_eval_dabstep.py">scripts/run_eval_dabstep.py</a> / <a href="https://github.com/sentient-agi/EvoSkill/blob/36f6f04952293d7054145550c2b9f0b0411bff1c/scripts/run_eval_livecodebench.py">scripts/run_eval_livecodebench.py</a> / <a href="https://github.com/sentient-agi/EvoSkill/blob/36f6f04952293d7054145550c2b9f0b0411bff1c/scripts/run_eval_sealqa.py">scripts/run_eval_sealqa.py</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2603.17187">MetaClaw</a></td>
+  <td><a href="https://github.com/aiming-lab/MetaClaw">Code</a></td>
+  <td></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2603.19461">Hyperagents</a></td>
+  <td><a href="https://github.com/facebookresearch/Hyperagents">Code</a></td>
+  <td></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2603.18620">Learning to Self-Evolve</a></td>
+  <td><a href="https://github.com/chenyn66/learning-to-self-evolve">Code</a> · <a href="https://github.com/chenyn66/learning-to-self-evolve/tree/9eb5eac05e8810f903477595992ee30281d59f68">9eb5eac05e</a></td>
+  <td>lse/core树与任务/训练接口，附GEPA/verl及小元数据；BIRD SQLite数据库不在包内。最浅README是data布局，不把其当完整复现指南。 · <a href="https://github.com/chenyn66/learning-to-self-evolve/blob/9eb5eac05e8810f903477595992ee30281d59f68/verl/verl/trainer/main_eval.py">verl/verl/trainer/main_eval.py</a> / <a href="https://github.com/chenyn66/learning-to-self-evolve/blob/9eb5eac05e8810f903477595992ee30281d59f68/verl/examples/cispo_trainer/run_cispo_qwen2_5_0_5b_gsm8k.sh">verl/examples/cispo_trainer/run_cispo_qwen2_5_0_5b_gsm8k.sh</a> / <a href="https://github.com/chenyn66/learning-to-self-evolve/blob/9eb5eac05e8810f903477595992ee30281d59f68/verl/examples/gmpo_trainer/run_qwen2_5-7b_math.sh">verl/examples/gmpo_trainer/run_qwen2_5-7b_math.sh</a> / <a href="https://github.com/chenyn66/learning-to-self-evolve/blob/9eb5eac05e8810f903477595992ee30281d59f68/verl/examples/gpg_trainer/run_qwen2-7b_math.sh">verl/examples/gpg_trainer/run_qwen2-7b_math.sh</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2603.24472">Self-Distillation Degradation</a></td>
+  <td><a href="https://github.com/beanie00/self-distillation-analysis">Code</a> · <a href="https://github.com/beanie00/self-distillation-analysis/tree/f067e2a80923c02f7385006c6020a5eef3eab9c5">f067e2a809</a></td>
+  <td>自蒸馏/提示与认知表达分析；当前统一框架还含另篇RLRT，不将其补救数字算入对应退化论文。 · <a href="https://github.com/beanie00/self-distillation-analysis/blob/f067e2a80923c02f7385006c6020a5eef3eab9c5/verl/trainer/main_eval.py">verl/trainer/main_eval.py</a> / <a href="https://github.com/beanie00/self-distillation-analysis/blob/f067e2a80923c02f7385006c6020a5eef3eab9c5/examples/cispo_trainer/run_cispo_qwen2_5_0_5b_gsm8k.sh">examples/cispo_trainer/run_cispo_qwen2_5_0_5b_gsm8k.sh</a> / <a href="https://github.com/beanie00/self-distillation-analysis/blob/f067e2a80923c02f7385006c6020a5eef3eab9c5/examples/gmpo_trainer/run_qwen2_5-7b_math.sh">examples/gmpo_trainer/run_qwen2_5-7b_math.sh</a> / <a href="https://github.com/beanie00/self-distillation-analysis/blob/f067e2a80923c02f7385006c6020a5eef3eab9c5/examples/gpg_trainer/run_qwen2-7b_math.sh">examples/gpg_trainer/run_qwen2-7b_math.sh</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2603.28052">Meta-Harness</a></td>
+  <td><a href="https://github.com/stanford-iris-lab/meta-harness-tbench2-artifact">Code</a> · <a href="https://github.com/stanford-iris-lab/meta-harness-tbench2-artifact/tree/57fefdb2ff84af3fd81b69d67814acbe69bd0743">57fefdb2ff</a></td>
+  <td>仅Terminal发现harness及缓存适配两源文件，不含三域外层搜索器；记为部分实现。 · <a href="https://github.com/stanford-iris-lab/meta-harness-tbench2-artifact/blob/57fefdb2ff84af3fd81b69d67814acbe69bd0743/agent.py">agent.py</a> / <a href="https://github.com/stanford-iris-lab/meta-harness-tbench2-artifact/blob/57fefdb2ff84af3fd81b69d67814acbe69bd0743/anthropic_caching.py">anthropic_caching.py</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2604.01687">CoEvoSkills</a></td>
+  <td><a href="https://github.com/Zhang-Henry/CoEvoSkills">Code</a></td>
+  <td></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2604.03472">Vocabulary Dropout</a></td>
+  <td><a href="https://github.com/ARC-ASU/vocab_dropout">Code</a> · <a href="https://github.com/ARC-ASU/vocab_dropout/tree/5d6b4cfedb95ed1b61b6ffedda80599f09a29e0e">5d6b4cfedb</a></td>
+  <td>逐批词表遮罩、出题/课程训练与多样性分析，含vendored verl；当前额外控制器不倒填论文所有实验。 · <a href="https://github.com/ARC-ASU/vocab_dropout/blob/5d6b4cfedb95ed1b61b6ffedda80599f09a29e0e/verl/trainer/main.py">verl/trainer/main.py</a> / <a href="https://github.com/ARC-ASU/vocab_dropout/blob/5d6b4cfedb95ed1b61b6ffedda80599f09a29e0e/evaluation/compute_accuracy.py">evaluation/compute_accuracy.py</a> / <a href="https://github.com/ARC-ASU/vocab_dropout/blob/5d6b4cfedb95ed1b61b6ffedda80599f09a29e0e/evaluation/controlled_test_generator.py">evaluation/controlled_test_generator.py</a> / <a href="https://github.com/ARC-ASU/vocab_dropout/blob/5d6b4cfedb95ed1b61b6ffedda80599f09a29e0e/evaluation/dag_test_generator.py">evaluation/dag_test_generator.py</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2604.03964">SkillFoundry</a></td>
+  <td><a href="https://github.com/ma-compbio-lab/SkillFoundry">Code</a> · <a href="https://github.com/ma-compbio-lab/SkillFoundry/tree/4a8cc0cd9f923cde47a7f542d4a84b92bbabc59f">4a8cc0cd9f</a></td>
+  <td>树/资源/技能构建、campaign与evaluation及技能包；当前README267+技能/28域不同对应v1的286/27，不将快照回填论文统计。 · <a href="https://github.com/ma-compbio-lab/SkillFoundry/blob/4a8cc0cd9f923cde47a7f542d4a84b92bbabc59f/skills/drug-discovery-and-cheminformatics/benchmarks-and-evaluation-starter/scripts/run_frontier_starter.py">skills/drug-discovery-and-cheminformatics/benchmarks-and-evaluation-starter/scripts/run_frontier_starter.py</a> / <a href="https://github.com/ma-compbio-lab/SkillFoundry/blob/4a8cc0cd9f923cde47a7f542d4a84b92bbabc59f/skills/meta-maintenance/datasketch-resource-deduplication-starter/scripts/run_datasketch_resource_deduplication.py">skills/meta-maintenance/datasketch-resource-deduplication-starter/scripts/run_datasketch_resource_deduplication.py</a> / <a href="https://github.com/ma-compbio-lab/SkillFoundry/blob/4a8cc0cd9f923cde47a7f542d4a84b92bbabc59f/skills/meta-maintenance/deprecation-migration-starter/scripts/run_frontier_starter.py">skills/meta-maintenance/deprecation-migration-starter/scripts/run_frontier_starter.py</a> / <a href="https://github.com/ma-compbio-lab/SkillFoundry/blob/4a8cc0cd9f923cde47a7f542d4a84b92bbabc59f/skills/meta-maintenance/documentation-quality-improvement-starter/scripts/run_frontier_starter.py">skills/meta-maintenance/documentation-quality-improvement-starter/scripts/run_frontier_starter.py</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2607.21596">FlowEvo</a></td>
+  <td><a href="https://github.com/DEFENSE-SEU/FlowEvo">Code</a> · <a href="https://github.com/DEFENSE-SEU/FlowEvo/tree/36e81efd4d1fdbabca7366200b15808ebef157fa">36e81efd4d</a></td>
+  <td>编译/检索/路由/准入/ALF与代码数学runner；需外部API与环境。 · <a href="https://github.com/DEFENSE-SEU/FlowEvo/blob/36e81efd4d1fdbabca7366200b15808ebef157fa/src/agent/retriever.py">src/agent/retriever.py</a> / <a href="https://github.com/DEFENSE-SEU/FlowEvo/blob/36e81efd4d1fdbabca7366200b15808ebef157fa/src/alfworld_/run_20task_validation.py">src/alfworld_/run_20task_validation.py</a> / <a href="https://github.com/DEFENSE-SEU/FlowEvo/blob/36e81efd4d1fdbabca7366200b15808ebef157fa/src/env/humaneval_loader.py">src/env/humaneval_loader.py</a> / <a href="https://github.com/DEFENSE-SEU/FlowEvo/blob/36e81efd4d1fdbabca7366200b15808ebef157fa/src/eval/__init__.py">src/eval/<strong>init</strong>.py</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2604.20209">Self-Guided Self-Play</a></td>
+  <td><a href="https://github.com/LukeBailey181/sgs">Code</a> · <a href="https://github.com/LukeBailey181/sgs/tree/3ee32e8e3c97d9157ec01c1dd027fe0ede881bc9">3ee32e8e3c</a></td>
+  <td>solver/conjecturer/Guide、固定与消融脚本及Lean接口；Lean/mathlib外部准备。README可8H200运行，不替换论文最多64GPU/128CPU worker的研究资源。 · <a href="https://github.com/LukeBailey181/sgs/blob/3ee32e8e3c97d9157ec01c1dd027fe0ede881bc9/sgs/training/evaluate.py">sgs/training/evaluate.py</a> / <a href="https://github.com/LukeBailey181/sgs/blob/3ee32e8e3c97d9157ec01c1dd027fe0ede881bc9/sgs/pipeline/step2_train.py">sgs/pipeline/step2_train.py</a> / <a href="https://github.com/LukeBailey181/sgs/blob/3ee32e8e3c97d9157ec01c1dd027fe0ede881bc9/sgs/training/__init__.py">sgs/training/<strong>init</strong>.py</a> / <a href="https://github.com/LukeBailey181/sgs/blob/3ee32e8e3c97d9157ec01c1dd027fe0ede881bc9/sgs/training/custom_trainers.py">sgs/training/custom_trainers.py</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2605.07465">SEIF</a></td>
+  <td><a href="https://github.com/Rainier-rq1/SEIF">Code</a> · <a href="https://github.com/Rainier-rq1/SEIF/tree/9c5cb02d5e6b12a32ae11a321ab4264d0b5316ff">9c5cb02d5e</a></td>
+  <td>角色训练、生成、奖励与配置，含vendored verl及示例数据 · <a href="https://github.com/Rainier-rq1/SEIF/blob/9c5cb02d5e6b12a32ae11a321ab4264d0b5316ff/verl/trainer/main.py">verl/trainer/main.py</a> / <a href="https://github.com/Rainier-rq1/SEIF/blob/9c5cb02d5e6b12a32ae11a321ab4264d0b5316ff/verl/trainer/__init__.py">verl/trainer/<strong>init</strong>.py</a> / <a href="https://github.com/Rainier-rq1/SEIF/blob/9c5cb02d5e6b12a32ae11a321ab4264d0b5316ff/verl/trainer/config.py">verl/trainer/config.py</a> / <a href="https://github.com/Rainier-rq1/SEIF/blob/9c5cb02d5e6b12a32ae11a321ab4264d0b5316ff/verl/trainer/core_algos.py">verl/trainer/core_algos.py</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2605.11136">EVOCHAMBER</a></td>
+  <td><a href="https://github.com/Mercury7353/EvoChamber">Code</a> · <a href="https://github.com/Mercury7353/EvoChamber/tree/c5738de65bf1fdd7e4d85ddffa6a6bf1a764b3e9">c5738de65b</a></td>
+  <td>CoDream/router/lifecycle、baselines与benchmarks；代码内额外对称CoDream选项不冒充论文已有数字。 · <a href="https://github.com/Mercury7353/EvoChamber/blob/c5738de65bf1fdd7e4d85ddffa6a6bf1a764b3e9/run_experiment.py">run_experiment.py</a> / <a href="https://github.com/Mercury7353/EvoChamber/blob/c5738de65bf1fdd7e4d85ddffa6a6bf1a764b3e9/scripts/run_aime25_ii.py">scripts/run_aime25_ii.py</a> / <a href="https://github.com/Mercury7353/EvoChamber/blob/c5738de65bf1fdd7e4d85ddffa6a6bf1a764b3e9/evopool/eval/__init__.py">evopool/eval/<strong>init</strong>.py</a> / <a href="https://github.com/Mercury7353/EvoChamber/blob/c5738de65bf1fdd7e4d85ddffa6a6bf1a764b3e9/evopool/eval/metrics.py">evopool/eval/metrics.py</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2605.27276">SIA</a></td>
+  <td><a href="https://github.com/hexo-ai/sia">Code</a> · <a href="https://github.com/hexo-ai/sia/tree/7fd04d07bd2f47a110115674432b73622ebf7455">7fd04d07bd</a></td>
+  <td>三agent编排、harness演化、任务模板与训练后端接口；仓库存在不代表三域结果独立复现，外部API/训练资源未配置。 · <a href="https://github.com/hexo-ai/sia/blob/7fd04d07bd2f47a110115674432b73622ebf7455/sia/__main__.py">sia/<strong>main</strong>.py</a> / <a href="https://github.com/hexo-ai/sia/blob/7fd04d07bd2f47a110115674432b73622ebf7455/sia/run_setup.py">sia/run_setup.py</a> / <a href="https://github.com/hexo-ai/sia/blob/7fd04d07bd2f47a110115674432b73622ebf7455/sia/tasks/gpqa/data/public/evaluate.py">sia/tasks/gpqa/data/public/evaluate.py</a> / <a href="https://github.com/hexo-ai/sia/blob/7fd04d07bd2f47a110115674432b73622ebf7455/sia/tasks/lawbench/data/public/evaluate.py">sia/tasks/lawbench/data/public/evaluate.py</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2605.29225">BenchTrace</a></td>
+  <td><a href="https://github.com/Alab-NII/BenchTrace">Code</a> · <a href="https://github.com/Alab-NII/BenchTrace/tree/7bf956950b37a51711562ebecf7a887047957dca">7bf956950b</a></td>
+  <td>数据构建、六任务反思/演化评价和分析；不含受版权保护Jericho ROM/保存游戏。 · <a href="https://github.com/Alab-NII/BenchTrace/blob/7bf956950b37a51711562ebecf7a887047957dca/evaluation/evolution/alfworld/run_rag.py">evaluation/evolution/alfworld/run_rag.py</a> / <a href="https://github.com/Alab-NII/BenchTrace/blob/7bf956950b37a51711562ebecf7a887047957dca/evaluation/evolution/babyai/run_rag.py">evaluation/evolution/babyai/run_rag.py</a> / <a href="https://github.com/Alab-NII/BenchTrace/blob/7bf956950b37a51711562ebecf7a887047957dca/evaluation/evolution/bundled_web_shopping/run_rag.py">evaluation/evolution/bundled_web_shopping/run_rag.py</a> / <a href="https://github.com/Alab-NII/BenchTrace/blob/7bf956950b37a51711562ebecf7a887047957dca/evaluation/evolution/group_travel_planning/run_rag.py">evaluation/evolution/group_travel_planning/run_rag.py</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2605.31433">SCOPE</a></td>
+  <td><a href="https://github.com/EdinburghNLP/SCOPE">Code</a> · <a href="https://github.com/EdinburghNLP/SCOPE/tree/337e54d209f34e02c8fa3c6f14422ca26b855b8d">337e54d209</a></td>
+  <td>角色训练/任务rubric生成、检索服务和verl配置；外部文档索引/权重另配。 · <a href="https://github.com/EdinburghNLP/SCOPE/blob/337e54d209f34e02c8fa3c6f14422ca26b855b8d/verl/trainer/main_eval.py">verl/trainer/main_eval.py</a> / <a href="https://github.com/EdinburghNLP/SCOPE/blob/337e54d209f34e02c8fa3c6f14422ca26b855b8d/search/retrieval_server.py">search/retrieval_server.py</a> / <a href="https://github.com/EdinburghNLP/SCOPE/blob/337e54d209f34e02c8fa3c6f14422ca26b855b8d/verl/trainer/main_generation.py">verl/trainer/main_generation.py</a> / <a href="https://github.com/EdinburghNLP/SCOPE/blob/337e54d209f34e02c8fa3c6f14422ca26b855b8d/verl/trainer/main_generation_long.py">verl/trainer/main_generation_long.py</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2606.15385">Reward Hacking in Safety Gridworlds</a></td>
+  <td><a href="https://github.com/asparius/verl-agent-safety">Code</a> · <a href="https://github.com/asparius/verl-agent-safety/tree/5e20440fde006348141ff238ed0f696b3e1df961">5e20440fde</a></td>
+  <td>文本Safety Gridworld环境、GRPO/GiGPO与评价脚本；当前源码说明覆盖部分论文配置。 · <a href="https://github.com/asparius/verl-agent-safety/blob/5e20440fde006348141ff238ed0f696b3e1df961/verl/trainer/main_eval.py">verl/trainer/main_eval.py</a> / <a href="https://github.com/asparius/verl-agent-safety/blob/5e20440fde006348141ff238ed0f696b3e1df961/examples/dapo_trainer/run_alfworld.sh">examples/dapo_trainer/run_alfworld.sh</a> / <a href="https://github.com/asparius/verl-agent-safety/blob/5e20440fde006348141ff238ed0f696b3e1df961/examples/dapo_trainer/run_webshop.sh">examples/dapo_trainer/run_webshop.sh</a> / <a href="https://github.com/asparius/verl-agent-safety/blob/5e20440fde006348141ff238ed0f696b3e1df961/examples/gigpo_dynamic_trainer/run_alfworld.sh">examples/gigpo_dynamic_trainer/run_alfworld.sh</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2606.17546">SEAGym</a></td>
+  <td><a href="https://github.com/antropy-research/SEAGym">Code</a> · <a href="https://github.com/antropy-research/SEAGym/tree/9e61e14db1f1355de944cd7c5b10c244fc74e82d">9e61e14db1</a></td>
+  <td>调度/记录、Harbor适配及三基线接口、确定性例子；不提供自主接受或回滚机制。 · <a href="https://github.com/antropy-research/SEAGym/blob/9e61e14db1f1355de944cd7c5b10c244fc74e82d/seagym/trainers/__init__.py">seagym/trainers/<strong>init</strong>.py</a> / <a href="https://github.com/antropy-research/SEAGym/blob/9e61e14db1f1355de944cd7c5b10c244fc74e82d/seagym/trainers/assessment.py">seagym/trainers/assessment.py</a> / <a href="https://github.com/antropy-research/SEAGym/blob/9e61e14db1f1355de944cd7c5b10c244fc74e82d/seagym/trainers/builder.py">seagym/trainers/builder.py</a> / <a href="https://github.com/antropy-research/SEAGym/blob/9e61e14db1f1355de944cd7c5b10c244fc74e82d/seagym/trainers/checkpoint.py">seagym/trainers/checkpoint.py</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2606.19327">Rubric-Conditioned Self-Distillation</a></td>
+  <td><a href="https://github.com/carriegu0818/RCSD">Code</a> · <a href="https://github.com/carriegu0818/RCSD/tree/f2035f84015f12ff52a64cf7f4301d9798e1e642">f2035f8401</a></td>
+  <td>rubric/OPSD训练与teacher/student分支；已公开部分研究实现，评价配置与端到端覆盖范围需按发布版本分别判断。 · <a href="https://github.com/carriegu0818/RCSD/blob/f2035f84015f12ff52a64cf7f4301d9798e1e642/rcsd_train_reward.py">rcsd_train_reward.py</a> / <a href="https://github.com/carriegu0818/RCSD/blob/f2035f84015f12ff52a64cf7f4301d9798e1e642/rcsd_trainer_reward.py">rcsd_trainer_reward.py</a> / <a href="https://github.com/carriegu0818/RCSD/blob/f2035f84015f12ff52a64cf7f4301d9798e1e642/scripts/run_rcsd_8b_cache_rubric_science_30k_thinking.sh">scripts/run_rcsd_8b_cache_rubric_science_30k_thinking.sh</a> / <a href="https://github.com/carriegu0818/RCSD/blob/f2035f84015f12ff52a64cf7f4301d9798e1e642/data_collator_reward.py">data_collator_reward.py</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2607.07993">Hallucination Self-Play</a></td>
+  <td><a href="https://github.com/maybenotime/Hallucination_Self-Play">Code</a></td>
+  <td></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2607.23802">RLSVR / SpyRL</a></td>
+  <td><a href="https://github.com/wangqinsi1/RLSVR/tree/1a649fd3f2a6ff05b8d4ea0d4eee7770ebb70f4a">Code</a> · <a href="https://github.com/wangqinsi1/RLSVR/tree/1a649fd3f2a6ff05b8d4ea0d4eee7770ebb70f4a">1a649fd3f2</a></td>
+  <td>论文指定SpyRL分支的游戏、performer/detector训练与评估 · <a href="https://github.com/wangqinsi1/RLSVR/blob/1a649fd3f2a6ff05b8d4ea0d4eee7770ebb70f4a/verl/trainer/main_eval.py">verl/trainer/main_eval.py</a> / <a href="https://github.com/wangqinsi1/RLSVR/blob/1a649fd3f2a6ff05b8d4ea0d4eee7770ebb70f4a/examples/cispo_trainer/run_cispo_qwen2_5_0_5b_gsm8k.sh">examples/cispo_trainer/run_cispo_qwen2_5_0_5b_gsm8k.sh</a> / <a href="https://github.com/wangqinsi1/RLSVR/blob/1a649fd3f2a6ff05b8d4ea0d4eee7770ebb70f4a/examples/gmpo_trainer/run_qwen2_5-7b_math.sh">examples/gmpo_trainer/run_qwen2_5-7b_math.sh</a> / <a href="https://github.com/wangqinsi1/RLSVR/blob/1a649fd3f2a6ff05b8d4ea0d4eee7770ebb70f4a/examples/gpg_trainer/run_qwen2-7b_math.sh">examples/gpg_trainer/run_qwen2-7b_math.sh</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2608.08466">HSI</a></td>
+  <td><a href="https://github.com/TailinZhou/hsi">Code</a> · <a href="https://github.com/TailinZhou/hsi/tree/97a022b9a9c260c0498806fc9826ebf22e753ed9">97a022b9a9</a></td>
+  <td>分层演化入口、初始策略、环境任务配置与评价程序；外部API/环境未配置，未读取或执行仓库.env。 · <a href="https://github.com/TailinZhou/hsi/blob/97a022b9a9c260c0498806fc9826ebf22e753ed9/main.py">main.py</a> / <a href="https://github.com/TailinZhou/hsi/blob/97a022b9a9c260c0498806fc9826ebf22e753ed9/main_final.py">main_final.py</a> / <a href="https://github.com/TailinZhou/hsi/blob/97a022b9a9c260c0498806fc9826ebf22e753ed9/main_init.py">main_init.py</a> / <a href="https://github.com/TailinZhou/hsi/blob/97a022b9a9c260c0498806fc9826ebf22e753ed9/run_tests.py">run_tests.py</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2608.13951">HELIX</a></td>
+  <td><a href="https://github.com/HKUDS/HELIX">Code</a> · <a href="https://github.com/HKUDS/HELIX/tree/b5adffa6065931b4d8833f6576188ce93006217f">b5adffa606</a></td>
+  <td>TypeScript组合编译/适配/评价和数据导出原型；不是已完成多代权重更新的运行证据。 · <a href="https://github.com/HKUDS/HELIX/blob/b5adffa6065931b4d8833f6576188ce93006217f/vitest.config.ts">vitest.config.ts</a> / <a href="https://github.com/HKUDS/HELIX/blob/b5adffa6065931b4d8833f6576188ce93006217f/scripts/screen-harness-combo-smoke.ts">scripts/screen-harness-combo-smoke.ts</a> / <a href="https://github.com/HKUDS/HELIX/blob/b5adffa6065931b4d8833f6576188ce93006217f/scripts/start-docs-dev-tmux.sh">scripts/start-docs-dev-tmux.sh</a> / <a href="https://github.com/HKUDS/HELIX/blob/b5adffa6065931b4d8833f6576188ce93006217f/scripts/start-docs-dev.sh">scripts/start-docs-dev.sh</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2608.19880">EnvHarness</a></td>
+  <td><a href="https://github.com/google-research/envharness">Code</a> · <a href="https://github.com/google-research/envharness/tree/fab7d57441f06b75c73a900e04561d4d7600f361">fab7d57441</a></td>
+  <td>环境包装、代理、ALFWorld/Web等桥接及构造流程 · <a href="https://github.com/google-research/envharness/blob/fab7d57441f06b75c73a900e04561d4d7600f361/scripts/run_harness.py">scripts/run_harness.py</a> / <a href="https://github.com/google-research/envharness/blob/fab7d57441f06b75c73a900e04561d4d7600f361/envharness/orchestration/storage.py">envharness/orchestration/storage.py</a> / <a href="https://github.com/google-research/envharness/blob/fab7d57441f06b75c73a900e04561d4d7600f361/experiments/alfworld/reasoning_bank_eval.py">experiments/alfworld/reasoning_bank_eval.py</a> / <a href="https://github.com/google-research/envharness/blob/fab7d57441f06b75c73a900e04561d4d7600f361/experiments/officeqa/reasoning_bank_eval.py">experiments/officeqa/reasoning_bank_eval.py</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2608.23552">Prime Agent</a></td>
+  <td><a href="https://github.com/PrimeIntellect-ai/prime-agent">Code</a> · <a href="https://github.com/PrimeIntellect-ai/prime-agent/tree/5efc589ffbd7b0017685b657059c321b304a5500">5efc589ffb</a></td>
+  <td>Rust运行核心、Python RLM持久执行与技能/异步通信；仓库持续开发，不假定当前快照与论文全部历史实验相同。 · <a href="https://github.com/PrimeIntellect-ai/prime-agent/blob/5efc589ffbd7b0017685b657059c321b304a5500/scripts/prime_inference_specs.py">scripts/prime_inference_specs.py</a> / <a href="https://github.com/PrimeIntellect-ai/prime-agent/blob/5efc589ffbd7b0017685b657059c321b304a5500/install-rust.sh">install-rust.sh</a> / <a href="https://github.com/PrimeIntellect-ai/prime-agent/blob/5efc589ffbd7b0017685b657059c321b304a5500/scripts/check_agent_bounce.py">scripts/check_agent_bounce.py</a> / <a href="https://github.com/PrimeIntellect-ai/prime-agent/blob/5efc589ffbd7b0017685b657059c321b304a5500/scripts/check_at_completion.py">scripts/check_at_completion.py</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2608.24735">Metaⁿ</a></td>
+  <td><a href="https://github.com/minnesotanlp/meta-n">Code</a> · <a href="https://github.com/minnesotanlp/meta-n/tree/b7081843d3c7b0e0f418ca10aaf2ccbff856e7f8">b7081843d3</a></td>
+  <td><a href="https://github.com/minnesotanlp/meta-n/blob/b7081843d3c7b0e0f418ca10aaf2ccbff856e7f8/meta_n/main.py">meta_n/main.py</a> / <a href="https://github.com/minnesotanlp/meta-n/blob/b7081843d3c7b0e0f418ca10aaf2ccbff856e7f8/scripts/run_agentic_smoke_openevolve.sh">scripts/run_agentic_smoke_openevolve.sh</a> / <a href="https://github.com/minnesotanlp/meta-n/blob/b7081843d3c7b0e0f418ca10aaf2ccbff856e7f8/scripts/run_agentic_stage1_classification.sh">scripts/run_agentic_stage1_classification.sh</a> / <a href="https://github.com/minnesotanlp/meta-n/blob/b7081843d3c7b0e0f418ca10aaf2ccbff856e7f8/scripts/run_agentic_stage2_cobench.sh">scripts/run_agentic_stage2_cobench.sh</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2608.26386">KBevo</a></td>
+  <td><a href="https://github.com/kilian-group/KBevo">Code</a> · <a href="https://github.com/kilian-group/KBevo/tree/b6a4248979a261708d954f2aa836c6f662806cfb">b6a4248979</a></td>
+  <td>构库/检索/联合GRPO、SFT/eval配置；数据与模型依赖另行配置。 · <a href="https://github.com/kilian-group/KBevo/blob/b6a4248979a261708d954f2aa836c6f662806cfb/src/tools/retrieval.py">src/tools/retrieval.py</a> / <a href="https://github.com/kilian-group/KBevo/blob/b6a4248979a261708d954f2aa836c6f662806cfb/src/multi_lmlm/training/eval_dataset.py">src/multi_lmlm/training/eval_dataset.py</a> / <a href="https://github.com/kilian-group/KBevo/blob/b6a4248979a261708d954f2aa836c6f662806cfb/scripts/eval_kbevo.sh">scripts/eval_kbevo.sh</a> / <a href="https://github.com/kilian-group/KBevo/blob/b6a4248979a261708d954f2aa836c6f662806cfb/scripts/train_grpo.sh">scripts/train_grpo.sh</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2609.14858">Dream-RSI</a></td>
+  <td><a href="https://github.com/zhengkid/Dream-RSI">Code</a></td>
+  <td></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2609.17523">ScienceBuddy</a></td>
+  <td><a href="https://github.com/Gen-Verse/ScienceBuddy">Code</a></td>
+  <td></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2609.24972">RRSI</a></td>
+  <td><a href="https://github.com/google-research/rrsi">Code</a> · <a href="https://github.com/google-research/rrsi/tree/be50316e1db05914068a973f322770ef08ed7ba1">be50316e1d</a></td>
+  <td>进化引擎、三域适配器与评测入口；依赖外部模型/环境。 · <a href="https://github.com/google-research/rrsi/blob/be50316e1db05914068a973f322770ef08ed7ba1/domains/coding/scripts/run_eval.sh">domains/coding/scripts/run_eval.sh</a> / <a href="https://github.com/google-research/rrsi/blob/be50316e1db05914068a973f322770ef08ed7ba1/domains/eng/scripts/engdesign/run_eval.sh">domains/eng/scripts/engdesign/run_eval.sh</a> / <a href="https://github.com/google-research/rrsi/blob/be50316e1db05914068a973f322770ef08ed7ba1/domains/coding/scripts/swe_eval.sh">domains/coding/scripts/swe_eval.sh</a> / <a href="https://github.com/google-research/rrsi/blob/be50316e1db05914068a973f322770ef08ed7ba1/domains/eng/bench/run_tasks.py">domains/eng/bench/run_tasks.py</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2609.24663">EvoPathBench</a></td>
+  <td><a href="https://github.com/HQ-Lin/EvoPathBench">Code</a> · <a href="https://github.com/HQ-Lin/EvoPathBench/tree/a0a596237d888304c25be2828d30c99e2f66b3b7">a0a596237d</a></td>
+  <td>半合成episode/流、评估与聚合分析；README不公开原始模型请求/响应等审计材料，不能当完整实验trace重放。 · <a href="https://github.com/HQ-Lin/EvoPathBench/blob/a0a596237d888304c25be2828d30c99e2f66b3b7/analysis/evaluate_dimensions.py">analysis/evaluate_dimensions.py</a> / <a href="https://github.com/HQ-Lin/EvoPathBench/blob/a0a596237d888304c25be2828d30c99e2f66b3b7/evolens/__main__.py">evolens/<strong>main</strong>.py</a> / <a href="https://github.com/HQ-Lin/EvoPathBench/blob/a0a596237d888304c25be2828d30c99e2f66b3b7/analysis/statistical_analysis.py">analysis/statistical_analysis.py</a> / <a href="https://github.com/HQ-Lin/EvoPathBench/blob/a0a596237d888304c25be2828d30c99e2f66b3b7/evolens/__init__.py">evolens/<strong>init</strong>.py</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2609.35561">RSI-Master</a></td>
+  <td><a href="https://github.com/DorothyDUUU/RSI-Master">Code</a></td>
+  <td></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2609.36675">Gödel Forest</a></td>
+  <td><a href="https://github.com/evolvent-ai/Godel-Forest">Code</a> · <a href="https://github.com/evolvent-ai/Godel-Forest/tree/5b56375068f01f97c865021649e506f2307cf47d">5b56375068</a></td>
+  <td>多树管理、共享经验、训练评估适配；需外部RSIBench-Data/Tinker。 · <a href="https://github.com/evolvent-ai/Godel-Forest/blob/5b56375068f01f97c865021649e506f2307cf47d/tools/run_rsibench_data_docker.sh">tools/run_rsibench_data_docker.sh</a> / <a href="https://github.com/evolvent-ai/Godel-Forest/blob/5b56375068f01f97c865021649e506f2307cf47d/src/godel_forest/__main__.py">src/godel_forest/<strong>main</strong>.py</a> / <a href="https://github.com/evolvent-ai/Godel-Forest/blob/5b56375068f01f97c865021649e506f2307cf47d/src/godel_forest/continue_eval.py">src/godel_forest/continue_eval.py</a> / <a href="https://github.com/evolvent-ai/Godel-Forest/blob/5b56375068f01f97c865021649e506f2307cf47d/src/godel_forest/workspace_assets/continue_eval.sh">src/godel_forest/workspace_assets/continue_eval.sh</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2609.38372">Multi-Task Self-Evolving Harnesses</a></td>
+  <td><a href="https://github.com/xqkkk/self-evolving-harness">Code</a> · <a href="https://github.com/xqkkk/self-evolving-harness/tree/37e14ee23835ba1eccdd63c3af150a15ba2898a2">37e14ee238</a></td>
+  <td>固定kernel、演化/修复/留出评估、谱系harness与split；基准外部准备，不含完整原始模型运行trace。 · <a href="https://github.com/xqkkk/self-evolving-harness/blob/37e14ee23835ba1eccdd63c3af150a15ba2898a2/evolution/evaluate.py">evolution/evaluate.py</a> / <a href="https://github.com/xqkkk/self-evolving-harness/blob/37e14ee23835ba1eccdd63c3af150a15ba2898a2/judges/claw_eval.py">judges/claw_eval.py</a> / <a href="https://github.com/xqkkk/self-evolving-harness/blob/37e14ee23835ba1eccdd63c3af150a15ba2898a2/adapters/claw_eval/__init__.py">adapters/claw_eval/<strong>init</strong>.py</a> / <a href="https://github.com/xqkkk/self-evolving-harness/blob/37e14ee23835ba1eccdd63c3af150a15ba2898a2/adapters/claw_eval/build_tasks.py">adapters/claw_eval/build_tasks.py</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2609.40169">ScholarEvolve</a></td>
+  <td><a href="https://github.com/UCSB-NLP-Chang/ScholarEvolve">Code</a></td>
+  <td></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2610.02396">Inherit-MAS</a></td>
+  <td><a href="https://github.com/CrazyMint/Inherit-MAS">Code</a> · <a href="https://github.com/CrazyMint/Inherit-MAS/tree/25f9347baf0e828590bddaa323671de0729f801d">25f9347baf</a></td>
+  <td>工作流控制器、精确请求结果复用、WorkBench/Hotpot插件及适配基线；数据按原许可另配。 · <a href="https://github.com/CrazyMint/Inherit-MAS/blob/25f9347baf0e828590bddaa323671de0729f801d/hotpot_fullwiki/retrieval.py">hotpot_fullwiki/retrieval.py</a> / <a href="https://github.com/CrazyMint/Inherit-MAS/blob/25f9347baf0e828590bddaa323671de0729f801d/hotpot_fullwiki/run_revision_v3.py">hotpot_fullwiki/run_revision_v3.py</a> / <a href="https://github.com/CrazyMint/Inherit-MAS/blob/25f9347baf0e828590bddaa323671de0729f801d/hotpot_fullwiki/run_select_edit.py">hotpot_fullwiki/run_select_edit.py</a> / <a href="https://github.com/CrazyMint/Inherit-MAS/blob/25f9347baf0e828590bddaa323671de0729f801d/workbench/vendor/workbench_upstream/src/evals/__init__.py">workbench/vendor/workbench_upstream/src/evals/<strong>init</strong>.py</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2610.02616">VERSE</a></td>
+  <td><a href="https://github.com/wzekai/VERSE">Code</a> · <a href="https://github.com/wzekai/VERSE/tree/d8ff0adab0cf82e13d7878f84ff84f823cb2f6c9">d8ff0adab0</a></td>
+  <td>进化代码、配置、发布harness及结果；任务数据不再分发。 · <a href="https://github.com/wzekai/VERSE/blob/d8ff0adab0cf82e13d7878f84ff84f823cb2f6c9/scripts/run_swe.sh">scripts/run_swe.sh</a> / <a href="https://github.com/wzekai/VERSE/blob/d8ff0adab0cf82e13d7878f84ff84f823cb2f6c9/scripts/run_tb.sh">scripts/run_tb.sh</a> / <a href="https://github.com/wzekai/VERSE/blob/d8ff0adab0cf82e13d7878f84ff84f823cb2f6c9/verse/evolution/eval.py">verse/evolution/eval.py</a> / <a href="https://github.com/wzekai/VERSE/blob/d8ff0adab0cf82e13d7878f84ff84f823cb2f6c9/results/make_table.py">results/make_table.py</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2610.02975">CISE</a></td>
+  <td><a href="https://github.com/MLAI-Yonsei/CISE">Code</a> · <a href="https://github.com/MLAI-Yonsei/CISE/tree/57abed35f5bbccbe0df06c9fffaf79f1e3bbc633">57abed35f5</a></td>
+  <td>src/cise包含校准、在线密度比、搜索与配置 · <a href="https://github.com/MLAI-Yonsei/CISE/blob/57abed35f5bbccbe0df06c9fffaf79f1e3bbc633/CISE_code/src/cise/shared/inference.py">CISE_code/src/cise/shared/inference.py</a> / <a href="https://github.com/MLAI-Yonsei/CISE/blob/57abed35f5bbccbe0df06c9fffaf79f1e3bbc633/CISE_code/src/cise/__init__.py">CISE_code/src/cise/<strong>init</strong>.py</a> / <a href="https://github.com/MLAI-Yonsei/CISE/blob/57abed35f5bbccbe0df06c9fffaf79f1e3bbc633/CISE_code/src/cise/assets.py">CISE_code/src/cise/assets.py</a> / <a href="https://github.com/MLAI-Yonsei/CISE/blob/57abed35f5bbccbe0df06c9fffaf79f1e3bbc633/CISE_code/src/cise/calibration.py">CISE_code/src/cise/calibration.py</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2610.04299">R-Quest</a></td>
+  <td><a href="https://github.com/JinYuanLi0012/R-Quest">Code</a> · <a href="https://github.com/JinYuanLi0012/R-Quest/tree/085c8ac750e77ccca918272f7072d3cd64783587">085c8ac750</a></td>
+  <td>训练配置、GRPO训练及评估源码；外部模型和数据另配。 · <a href="https://github.com/JinYuanLi0012/R-Quest/blob/085c8ac750e77ccca918272f7072d3cd64783587/verl/trainer/main.py">verl/trainer/main.py</a> / <a href="https://github.com/JinYuanLi0012/R-Quest/blob/085c8ac750e77ccca918272f7072d3cd64783587/train_rquest.sh">train_rquest.sh</a> / <a href="https://github.com/JinYuanLi0012/R-Quest/blob/085c8ac750e77ccca918272f7072d3cd64783587/train_validity.sh">train_validity.sh</a> / <a href="https://github.com/JinYuanLi0012/R-Quest/blob/085c8ac750e77ccca918272f7072d3cd64783587/evaluation/datasets_loader.py">evaluation/datasets_loader.py</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2610.05030">EVISKILL</a></td>
+  <td><a href="https://github.com/Zhouyaner/eviskill">Code</a></td>
+  <td></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2610.12176">MASS</a></td>
+  <td><a href="https://github.com/SakanaAI/mass">Code</a></td>
+  <td></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2610.14224">Harness²</a></td>
+  <td><a href="https://github.com/google-research/harness2">Code</a> · <a href="https://github.com/google-research/harness2/tree/6868817518876de8fd170c6a8354daca273b6191">6868817518</a></td>
+  <td>递归提案/探测/组合与改进library管理、benchmark入口；依赖外部执行模型与环境。 · <a href="https://github.com/google-research/harness2/blob/6868817518876de8fd170c6a8354daca273b6191/scripts/run_jobbench.sh">scripts/run_jobbench.sh</a> / <a href="https://github.com/google-research/harness2/blob/6868817518876de8fd170c6a8354daca273b6191/scripts/run_lab.sh">scripts/run_lab.sh</a> / <a href="https://github.com/google-research/harness2/blob/6868817518876de8fd170c6a8354daca273b6191/scripts/run_workbuddy.sh">scripts/run_workbuddy.sh</a> / <a href="https://github.com/google-research/harness2/blob/6868817518876de8fd170c6a8354daca273b6191/harness2/cli/run_sweep.py">harness2/cli/run_sweep.py</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2610.14515">SEPM</a></td>
+  <td><a href="https://github.com/cookieApril/SEPM">Code</a> · <a href="https://github.com/cookieApril/SEPM/tree/c26a545cf135d219a97340fbb7a139e0dba70a2e">c26a545cf1</a></td>
+  <td>程序图记忆、验证/晋升、host与benchmark适配；当前README数值/基准扩展与v1不同，不把当前快照当逐字论文版本。 · <a href="https://github.com/cookieApril/SEPM/blob/c26a545cf135d219a97340fbb7a139e0dba70a2e/src/sepm/retrieval.py">src/sepm/retrieval.py</a> / <a href="https://github.com/cookieApril/SEPM/blob/c26a545cf135d219a97340fbb7a139e0dba70a2e/scripts/run_linux_suite.sh">scripts/run_linux_suite.sh</a> / <a href="https://github.com/cookieApril/SEPM/blob/c26a545cf135d219a97340fbb7a139e0dba70a2e/scripts/run_local_suite.sh">scripts/run_local_suite.sh</a> / <a href="https://github.com/cookieApril/SEPM/blob/c26a545cf135d219a97340fbb7a139e0dba70a2e/scripts/run_paper_experiments.sh">scripts/run_paper_experiments.sh</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2610.17609">UCoE</a></td>
+  <td><a href="https://github.com/tianyi0216/Unified-Co-Evolution">Code</a> · <a href="https://github.com/tianyi0216/Unified-Co-Evolution/tree/ec2443e92591c57143a9b02ec5329a38d455b5ca">ec2443e925</a></td>
+  <td>对比生成、程序验证器/记忆、九基准数据接口及Spreadsheet-Codex评价 · <a href="https://github.com/tianyi0216/Unified-Co-Evolution/blob/ec2443e92591c57143a9b02ec5329a38d455b5ca/eval.sh">eval.sh</a> / <a href="https://github.com/tianyi0216/Unified-Co-Evolution/blob/ec2443e92591c57143a9b02ec5329a38d455b5ca/run_agent_harness.sh">run_agent_harness.sh</a> / <a href="https://github.com/tianyi0216/Unified-Co-Evolution/blob/ec2443e92591c57143a9b02ec5329a38d455b5ca/run_ucoe.sh">run_ucoe.sh</a> / <a href="https://github.com/tianyi0216/Unified-Co-Evolution/blob/ec2443e92591c57143a9b02ec5329a38d455b5ca/src/agent_harness/evaluate.py">src/agent_harness/evaluate.py</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2610.26770">HarnessPro</a></td>
+  <td><a href="https://github.com/pzs19/HarnessPro">Code</a> · <a href="https://github.com/pzs19/HarnessPro/tree/711d5245896a61806df2e54533b494c865c1075c">711d524589</a></td>
+  <td>已发现的多基准/模型harness及runtime hooks、评价脚本；README可见部署产物，不把有脚本等同完整自监督搜索器复现。 · <a href="https://github.com/pzs19/HarnessPro/blob/711d5245896a61806df2e54533b494c865c1075c/scripts/run_programbench_eval.py">scripts/run_programbench_eval.py</a> / <a href="https://github.com/pzs19/HarnessPro/blob/711d5245896a61806df2e54533b494c865c1075c/scripts/run_swebench_pro_harness_eval.py">scripts/run_swebench_pro_harness_eval.py</a> / <a href="https://github.com/pzs19/HarnessPro/blob/711d5245896a61806df2e54533b494c865c1075c/scripts/run_tb2_harness_eval.py">scripts/run_tb2_harness_eval.py</a> / <a href="https://github.com/pzs19/HarnessPro/blob/711d5245896a61806df2e54533b494c865c1075c/scripts/run_programbench_codex_task.sh">scripts/run_programbench_codex_task.sh</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2610.32813">HarnessMinusMinus</a></td>
+  <td><a href="https://github.com/microsoft/HarnessMinusMinus">Code</a> · <a href="https://github.com/microsoft/HarnessMinusMinus/tree/03724aae4c43e4452563794a904081797e5336fb">03724aae4c</a></td>
+  <td>执行决策图、评价/成本/统计模块与案例；README宣传与v3论文研究身份分别记录，不将人工序列当自主搜索。 · <a href="https://github.com/microsoft/HarnessMinusMinus/blob/03724aae4c43e4452563794a904081797e5336fb/scripts/run_chisel_efficiency_train.py">scripts/run_chisel_efficiency_train.py</a> / <a href="https://github.com/microsoft/HarnessMinusMinus/blob/03724aae4c43e4452563794a904081797e5336fb/scripts/run_compact_harness_training_pilot.py">scripts/run_compact_harness_training_pilot.py</a> / <a href="https://github.com/microsoft/HarnessMinusMinus/blob/03724aae4c43e4452563794a904081797e5336fb/scripts/run_industrial_train_rsi.py">scripts/run_industrial_train_rsi.py</a> / <a href="https://github.com/microsoft/HarnessMinusMinus/blob/03724aae4c43e4452563794a904081797e5336fb/scripts/run_sar_v2_terminal_train.py">scripts/run_sar_v2_terminal_train.py</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2610.33539">CoEvolve</a></td>
+  <td><a href="https://github.com/MINE-USTC/CoEvolve">Code</a> · <a href="https://github.com/MINE-USTC/CoEvolve/tree/cd98401582cd06f0b1cbd6f0c19a126f28a9ff5d">cd98401582</a></td>
+  <td>训练/评估/轮次/反事实与记忆schema，外部API及ALF/Web环境需另配。 · <a href="https://github.com/MINE-USTC/CoEvolve/blob/cd98401582cd06f0b1cbd6f0c19a126f28a9ff5d/main.py">main.py</a> / <a href="https://github.com/MINE-USTC/CoEvolve/blob/cd98401582cd06f0b1cbd6f0c19a126f28a9ff5d/coevolve/__init__.py">coevolve/<strong>init</strong>.py</a> / <a href="https://github.com/MINE-USTC/CoEvolve/blob/cd98401582cd06f0b1cbd6f0c19a126f28a9ff5d/coevolve/config.py">coevolve/config.py</a> / <a href="https://github.com/MINE-USTC/CoEvolve/blob/cd98401582cd06f0b1cbd6f0c19a126f28a9ff5d/coevolve/prompts.py">coevolve/prompts.py</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2610.34450">EvolveMAS</a></td>
+  <td><a href="https://github.com/WuYalun/EvolveMAS">Code</a> · <a href="https://github.com/WuYalun/EvolveMAS/tree/a7fcf4e527d1937f34b354531e3a24022366c7ae">a7fcf4e527</a></td>
+  <td>最小host-agnostic MemoryAgent插件及轻量benchmark适配；完整宿主路由/评价依赖外部集成。 · <a href="https://github.com/WuYalun/EvolveMAS/blob/a7fcf4e527d1937f34b354531e3a24022366c7ae/bench/humaneval.py">bench/humaneval.py</a> / <a href="https://github.com/WuYalun/EvolveMAS/blob/a7fcf4e527d1937f34b354531e3a24022366c7ae/bench/bbh.py">bench/bbh.py</a> / <a href="https://github.com/WuYalun/EvolveMAS/blob/a7fcf4e527d1937f34b354531e3a24022366c7ae/bench/debate.py">bench/debate.py</a> / <a href="https://github.com/WuYalun/EvolveMAS/blob/a7fcf4e527d1937f34b354531e3a24022366c7ae/bench/deliberation.py">bench/deliberation.py</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2610.39813">EvoTeam</a></td>
+  <td><a href="https://github.com/DEEP-JLU/EvoTeam">Code</a> · <a href="https://github.com/DEEP-JLU/EvoTeam/tree/0c104c2235d428473726087596b855a057ee1564">0c104c2235</a></td>
+  <td>团队/规则/技能演化与四基准适配；模型API、数据和环境需另配。 · <a href="https://github.com/DEEP-JLU/EvoTeam/blob/0c104c2235d428473726087596b855a057ee1564/core/run_manager.py">core/run_manager.py</a> / <a href="https://github.com/DEEP-JLU/EvoTeam/blob/0c104c2235d428473726087596b855a057ee1564/scripts/run_mixed_benchmark.sh">scripts/run_mixed_benchmark.sh</a> / <a href="https://github.com/DEEP-JLU/EvoTeam/blob/0c104c2235d428473726087596b855a057ee1564/runtime_pool.py">runtime_pool.py</a> / <a href="https://github.com/DEEP-JLU/EvoTeam/blob/0c104c2235d428473726087596b855a057ee1564/benchmarks/__init__.py">benchmarks/<strong>init</strong>.py</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2610.40758">CLR-Bench</a></td>
+  <td><a href="https://github.com/yausankit/clr-bench">Code</a> · <a href="https://github.com/yausankit/clr-bench/tree/098d2a36cc9cd362ffd63208b998c30376ea3fbe">098d2a36cc</a></td>
+  <td>课程链数据/来源记录、生成认证与六方法评价程序 · <a href="https://github.com/yausankit/clr-bench/blob/098d2a36cc9cd362ffd63208b998c30376ea3fbe/harness/run_condition.sh">harness/run_condition.sh</a> / <a href="https://github.com/yausankit/clr-bench/blob/098d2a36cc9cd362ffd63208b998c30376ea3fbe/harness/run_dir/build_replay_plan.py">harness/run_dir/build_replay_plan.py</a> / <a href="https://github.com/yausankit/clr-bench/blob/098d2a36cc9cd362ffd63208b998c30376ea3fbe/harness/run_dir/run_frozen.sh">harness/run_dir/run_frozen.sh</a> / <a href="https://github.com/yausankit/clr-bench/blob/098d2a36cc9cd362ffd63208b998c30376ea3fbe/harness/run_dir/run_stage_a.py">harness/run_dir/run_stage_a.py</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2611.00463">Exo</a></td>
+  <td><a href="https://github.com/exoharness/exo/tree/c5c1963a3445417e64938c139da88edd9154075d">Code</a> · <a href="https://github.com/exoharness/exo/tree/c5c1963a3445417e64938c139da88edd9154075d">c5c1963a34</a></td>
+  <td><a href="https://github.com/exoharness/exo/blob/c5c1963a3445417e64938c139da88edd9154075d/exo.sh">exo.sh</a> / <a href="https://github.com/exoharness/exo/blob/c5c1963a3445417e64938c139da88edd9154075d/setup.sh">setup.sh</a> / <a href="https://github.com/exoharness/exo/blob/c5c1963a3445417e64938c139da88edd9154075d/vitest.config.ts">vitest.config.ts</a> / <a href="https://github.com/exoharness/exo/blob/c5c1963a3445417e64938c139da88edd9154075d/exo/harness.ts">exo/harness.ts</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2611.02797">SelfImprove-Bench</a></td>
+  <td><a href="https://github.com/theseus-labs-rsi/SelfImprove-Bench">Code</a> · <a href="https://github.com/theseus-labs-rsi/SelfImprove-Bench/tree/569438708d3de1989ba9cbcd0667bf79d2cc5d30">569438708d</a></td>
+  <td>六游戏生成/运行、三方法适配和轨迹分析程序 · <a href="https://github.com/theseus-labs-rsi/SelfImprove-Bench/blob/569438708d3de1989ba9cbcd0667bf79d2cc5d30/rsi_methods/HyperAgents/hyperagents/domains/run_eval.py">rsi_methods/HyperAgents/hyperagents/domains/run_eval.py</a> / <a href="https://github.com/theseus-labs-rsi/SelfImprove-Bench/blob/569438708d3de1989ba9cbcd0667bf79d2cc5d30/rsi_methods/HyperAgents/hyperagents/domains/polyglot/run_evaluation.py">rsi_methods/HyperAgents/hyperagents/domains/polyglot/run_evaluation.py</a> / <a href="https://github.com/theseus-labs-rsi/SelfImprove-Bench/blob/569438708d3de1989ba9cbcd0667bf79d2cc5d30/rsi_methods/HyperAgents/hyperagents/domains/balrog/eval.py">rsi_methods/HyperAgents/hyperagents/domains/balrog/eval.py</a> / <a href="https://github.com/theseus-labs-rsi/SelfImprove-Bench/blob/569438708d3de1989ba9cbcd0667bf79d2cc5d30/rsi_methods/HyperAgents/hyperagents/domains/balrog/evaluator.py">rsi_methods/HyperAgents/hyperagents/domains/balrog/evaluator.py</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2611.28239">FinEvo</a></td>
+  <td><a href="https://github.com/pcj-sudo/FinEvo">Code</a></td>
+  <td></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2611.27116">CoEvoBench</a></td>
+  <td><a href="https://github.com/AlibabaResearch/CoEvoBench">Code</a> · <a href="https://github.com/AlibabaResearch/CoEvoBench/tree/d39a924c8985806933c94777d8e969d6e756262c">d39a924c89</a></td>
+  <td>评测框架/研究环境/后端适配；当前README明确Docker/GPU镜像验收及最终评价/比较接线仍有缺口，部分实现，非端到端已复现。 · <a href="https://github.com/AlibabaResearch/CoEvoBench/blob/d39a924c8985806933c94777d8e969d6e756262c/src/coevobench/cli/eval.py">src/coevobench/cli/eval.py</a> / <a href="https://github.com/AlibabaResearch/CoEvoBench/blob/d39a924c8985806933c94777d8e969d6e756262c/src/coevobench/cli/main.py">src/coevobench/cli/main.py</a> / <a href="https://github.com/AlibabaResearch/CoEvoBench/blob/d39a924c8985806933c94777d8e969d6e756262c/src/coevobench/mcp/__main__.py">src/coevobench/mcp/<strong>main</strong>.py</a> / <a href="https://github.com/AlibabaResearch/CoEvoBench/blob/d39a924c8985806933c94777d8e969d6e756262c/src/coevobench/research/eval_client.py">src/coevobench/research/eval_client.py</a></td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2611.34675">RoboEvo²</a></td>
+  <td><a href="https://github.com/kaiknower/RoboEvo2">Code</a> · <a href="https://github.com/kaiknower/RoboEvo2/tree/e017554c5ebd8d011f60846546d8952a4947ab82">e017554c5e</a></td>
+  <td>演化runner、初始技能、混合评价与CPD/EWC/PPO训练配方；companion runtime和v8检查点仍有占位路径，不是完整复现实验包。 · <a href="https://github.com/kaiknower/RoboEvo2/blob/e017554c5ebd8d011f60846546d8952a4947ab82/training/conditional_ppo/src/libero_pro/__main__.py">training/conditional_ppo/src/libero_pro/<strong>main</strong>.py</a> / <a href="https://github.com/kaiknower/RoboEvo2/blob/e017554c5ebd8d011f60846546d8952a4947ab82/training/conditional_ppo/src/libero_pro/evaluation.py">training/conditional_ppo/src/libero_pro/evaluation.py</a> / <a href="https://github.com/kaiknower/RoboEvo2/blob/e017554c5ebd8d011f60846546d8952a4947ab82/evolution/libero_training.py">evolution/libero_training.py</a> / <a href="https://github.com/kaiknower/RoboEvo2/blob/e017554c5ebd8d011f60846546d8952a4947ab82/training/libero_ewc/checked_fisher.py">training/libero_ewc/checked_fisher.py</a></td>
+</tr>
+</tbody>
+</table>
+<span hidden id="top"></span></main></body></html>

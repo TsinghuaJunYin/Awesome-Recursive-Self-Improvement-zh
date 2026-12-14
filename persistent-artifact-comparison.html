@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Awesome Recursive Self-Improvement</title><style>body{margin:0;color:#1f2328;font:16px/1.65 system-ui,sans-serif}main{max-width:1160px;margin:24px auto;padding:24px}h1,h2{border-bottom:1px solid #d1d9e0}a{color:#0969da}table{border-collapse:collapse;display:block;overflow:auto}th,td{border:1px solid #d1d9e0;padding:8px 12px}tr:nth-child(2n){background:#f6f8fa}</style><style id="paper-figure-theme">
+:root{--fg:#202124;--blue:#0969DA;--soft:#fff}body{background:#fff!important;color:#202124!important}main{max-width:1060px;margin:32px auto 60px;padding:28px 42px;border:0!important;border-radius:0!important;box-shadow:none!important;background:#fff!important}h1,h2,h3,h4,h5,h6{color:#202124!important;border:0!important;box-shadow:none!important}a,a:visited,a strong,a b{color:#0969DA!important}p,li,small,.muted,.venue,.summary,.notes,.method-name,.group-count,.group-intro,.lead,.result{color:#202124}figure.paper-figure{display:block;margin:32px 0;padding:0;border:0!important;border-radius:0!important;box-shadow:none!important;background:transparent!important;break-inside:avoid}figure.paper-figure img{display:block;max-width:100%;width:auto;height:auto;margin:0 auto;border:0!important;border-radius:0!important;box-shadow:none!important;background:transparent!important}.figure-caption{font-size:14px;line-height:1.8;margin:14px 0 6px}.figure-credit{font-size:12px;margin:0 0 26px}.figure-credit a{color:#0969DA}.research-resources{margin:24px 0;font-size:14px;padding:0;border:0;background:transparent}.filter,.toolbar,.no-result,blockquote,.footer,.entry,.paper-group h3{border:0!important;border-radius:0!important;box-shadow:none!important;background:transparent!important}.filter{padding:0}blockquote{padding-left:0}code{background:transparent;border:0;border-radius:0}h1,h2{padding-bottom:0}.badge b,.badge span{background:transparent!important;color:#202124!important}.badge{border-radius:0}table{border-collapse:collapse}th,td{border-color:#d1d9e0}tr:nth-child(even){background:#fff}@media(max-width:700px){main{margin:0;padding:24px 18px;max-width:100%}.paper-figure{margin:26px 0}img{max-width:100%}.toolbar{max-width:100%}input,select{max-width:100%}}
+</style></head><body><main><h1 id="持久工件记忆程序与固定改进器">持久工件、记忆程序与固定改进器</h1>
+<p><a href="README.html">目录</a> · <a href="paper-notes.html">逐篇详解</a></p>
+<p>持久状态可以是程序、记忆库、playbook、团队配置或宪章。比较时记录哪些状态跨任务保留，以及哪个组件提出下一次修改。程序选择、记忆库更新与提议器能力提高分别作为实验结果。</p>
+<table>
+<thead>
+<tr>
+  <th>研究</th>
+  <th>可编辑状态</th>
+  <th>跨轮机制与对照</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/zhang26fa.html">MemEvolve</a></td>
+  <td>记忆程序与经验库</td>
+  <td>记忆内容与Encode/Store/Retrieve/Manage程序结构分别演化；每个候选重新积累经验库。外层候选生成/选择与被改写的内部记忆管理逻辑分列，比较三轮三子代与贪心八替换时保留评估预算差。</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2602.07755">ALMA</a></td>
+  <td>可执行记忆架构及部署时内容</td>
+  <td>可执行记忆设计进入代码与评价日志档案，元agent据日志改写并修复候选。11步搜索/43设计与选定设计的3次部署重复是不同统计单位；部署时的内容更新单列。</td>
+</tr>
+<tr>
+  <td><a href="https://aclanthology.org/2026.emnlp-main.1364/">MemPro</a></td>
+  <td>构建、检索、整合与回答程序版本树</td>
+  <td>记忆构建、检索、整合、作答等可执行管线在版本树中编辑和调试；持续程序选择与单次问答的记忆内容修改分开。问题留出、历史留出及离线演化成本分别记录。</td>
+</tr>
+<tr>
+  <td><a href="https://aclanthology.org/2026.acl-long.952/">Mem2Evolve</a></td>
+  <td>经验库与可复用工具/专家资产</td>
+  <td>经验库驱动工具/专家资产的创建、测试、保留和复用，能力集本身可增长。冷启动、预存经验与新增工具可用性分别比较；生成测试和独立任务结果是不同验收层。</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2509.25140">ReasoningBank</a></td>
+  <td>标题化成功/失败策略记忆</td>
+  <td>自判成功/失败轨迹提炼为后续任务复用的策略记忆；MaTTS同题多轨迹与跨任务记忆收益分开，k=5与最终pass@1不混算，记忆构建费单列。</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2510.04618">ACE</a></td>
+  <td>条目级playbook、权重与去重状态</td>
+  <td>Generator/Reflector/Curator以条目delta维护跨任务playbook，任务模型权重保持固定。改进对象是持久上下文；离线适应、冷启动在线、离线暖启在线和缓存经济性分别比较。</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/hu26bg.html">EvoMAS</a></td>
+  <td>跨查询共享的拓扑、角色、模型、工具与经验种群</td>
+  <td>种群的拓扑、角色、模型指派及属性随变异/交叉和评价反馈变化，轨迹经验跨候选共享。被搜索系统与固定meta-model/选择器分列；共享查询顺序与八worker状态影响验收。</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/chi26b.html">EvoCF</a></td>
+  <td>试次间符号经验与反事实计划</td>
+  <td>反事实计划与经验在试次间更新。独立抽样任务之间的记忆保留范围在所述协议中未明确；可与持久跨任务记忆作邻近机制比较。</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.mlr.press/v306/kumar26f.html">Evolved Constitutions</a></td>
+  <td>跨比赛演化的自然语言宪章</td>
+  <td>多轮比赛的自然语言宪章是可修改工件，OpenEvolve三岛/MAP-Elites与适应度权重属于固定外层设计。两次搜索评价与十次终评、强制淘汰的33%生存上限分别解释。</td>
+</tr>
+</tbody>
+</table>
+<h2 id="可执行比较">可执行比较</h2>
+<ul>
+<li><p>交叉固定/演化记忆程序与空库/继承库，匹配构库任务、检索上限、基座和任务顺序。MemEvolve、ALMA与MemPro分别提供程序搜索与内容更新接口。</p>
+</li>
+<li><p>对ReasoningBank与ACE固定任务流，以匹配的同题采样比较历史记忆。在在线实验中先预测后更新，分列真实答案反馈与执行反馈。</p>
+</li>
+<li><p>对EvoMAS与演化宪章，固定元模型、适应度权重与候选评价预算，再改变继承工件；记录共享种群和评价调用。EvoCF提供试次适配的邻近比较，并应明确记忆重置边界。</p>
+</li>
+<li><p>分列搜索、验证、存储、检索与任务执行成本。估计搜索变异时重复完整搜索；同一已选程序的重复部署对应另一类不确定性。</p>
+</li>
+</ul>
+<h3 id="memevolve">MemEvolve</h3>
+<p>用Encode/Store/Retrieve/Manage统一12类记忆方法，内环每候选空库积累，外环按表现/费用/时延Pareto排名和诊断重设计演化接口；已测模块冻结、随机/贪心搜索、重复试验、延长演化及固定架构跨任务/模型/框架。</p>
+<p>TaskCraft300工作子集、120新题演化；Kmax3/K1/S3，每候选60轨迹含40新+20旧；WebWalker170/680、xBench100、GAIA165分级；pass1/2/3分列；表5三次均值std；GAIA API .085对.086但时延693.33对505.46秒</p>
+<p>Kimi-K2的WebWalkerQA从52.35到69.41，相差17.06个百分点。GAIA每题API费0.085对0.086美元，时延693.33对505.46秒；离线设计搜索另计。</p>
+<p>内环空库重置不是跨代无限累积；固定架构迁移仍允许目标任务流更新记忆内容。主文每候选60含20复用，附录按轮40新题，单位不同；GAIA演化用Level1加TaskCraft，整体不作严格GAIA留出。贪心8替换/轮对3整体后代非等候选评估；每题API费用不含整套搜索成本，时延可能增加。</p>
+<h3 id="alma">ALMA</h3>
+<p>元代理在可执行记忆设计档案中采样、诊断、编程与最多三次运行错误修复，搜索子模块数据库及通用读取/更新编排；静态collection/deployment协议选设计，另测固定设计跨基座及允许内容更新的分布迁移。</p>
+<p>ALFWorld/TextWorld/Baba Is AI/MiniHack；学习/测试集各分为构库与部署；11个搜索步骤产生43个设计，GPT-5元代理/nano执行；同一选定设计部署3次报告mean±SE。ALFWorld用70个已见任务构库，再在未见任务动态部署，成功率84.1%，允许记忆内容更新。</p>
+<p>ALFWorld的70个已见构库任务后，未见任务动态部署成功率84.1%；mini Baba为33.3，Cheatsheet为38.0。0.09美元只覆盖所述构库/检索。</p>
+<p>设计搜索在预划分学习集离线进行，非部署中在线演化架构。三次deployment的SE非三次独立架构搜索；总体最佳不等各域严格最优，mini Baba33.3低于Cheatsheet38.0。0.09美元为构库/检索的memory成本，不含元搜索和actor执行。沙箱/人工监督不等形式安全保证。</p>
+<h3 id="mempro">MemPro</h3>
+<p>把可执行构建/检索/整合/答题程序及提示作为版本树节点，以训练子集日志选择父版本，经EDIT/DEBUG/TERMINATE扩展和训练集评估形成子版本；已有无代码、链式、单轮及单次编辑消融，并固定演化程序跨执行模型。</p>
+<p>LME50/450、LoCoMo154/1386问题留出；Hotpot128题共用30/98题、3上下文=90训练题境单元；NarrativeQA40/300；自跑3次均值，LLMjudge与QA F1分列；外15/内20步；推理token排除离线；固定程序Qwen迁移</p>
+<p>固定演化程序可跨执行模型迁移；推理token统计排除离线演化。LoCoMo实现按逐QA聚合，类别均值表注与原表数值的权重关系仍需澄清。</p>
+<p>GEPA已匹配优化器/迭代/演化题，不能称无公平提示控制；主表仍混合复跑和引用结果。成本仅任务推理、排除离线演化；同题不同上下文不是独立题，LoCoMo问题不交不保证历史不交。表1类别均值表注与数值不一致，当前源码按逐QA聚合，精确原表权重待澄清；总分不保证所有类别改善或程序安全。</p>
+<h3 id="mem2evolve">Mem2Evolve</h3>
+<p>分开保存专家/工具资产与成功/失败经验，以经验指导按需创建、单元测试修正及跨任务复用；任务执行LLM不做参数更新。</p>
+<p>8基准：GAIA166、ALFWorld134、HotpotQA/2Wiki各500抽样、AIME24/25各30、TravelPlanner1000、WebShop251；分别为Pass@1、成功率、EM及TravelPlanner五指标平均，表2再作等权宏平均。</p>
+<p>8基准先保留各自Pass@1、成功率、EM及TravelPlanner五指标平均，再作基准等权宏平均；冷启动和预存经验分别比较。</p>
+<p>主表冷启动与§5预存记忆实验分开；扩大工具集合的收益不等于仅经验检索增益。LLM自生测试非外部正确性保证，未提供同总预算的全流程效率比较。项目仓库目前为网页，非研究实现。</p>
+<h3 id="reasoningbank">ReasoningBank</h3>
+<p>从自评成功和失败轨迹提取标题、描述与策略正文，检索后注入系统指令；MaTTS利用同题多条经历对照提炼记忆并支持后续任务。</p>
+<p>WebArena网页行动、Mind2Web跨任务/网站/领域操作、SWE-Bench-Verified软件问题解决，分别保存SR、步数与解决率。记忆从空库开始随任务流累积；任务顺序、模型、检索预算和MaTTS轨迹数是关键配置。比较同一题目的即时多采样收益与历史记忆迁移收益时分别固定变量，保留构库轨迹到测试任务的映射。数据与环境许可随上游基准及作者仓库条款。</p>
+<p>Gemini-2.5-flash在684个WebArena任务的成功率为40.5（无记忆）、48.8（ReasoningBank）、51.8（加MaTTS）；MaTTS并行k=5，最终仍按pass@1。</p>
+<p>WebArena表1覆盖五个子集共684任务，报告成功率与交互步数，MaTTS并行配置k=5且最终按pass@1评价。Gemini-2.5-flash的无记忆、ReasoningBank、加MaTTS成功率分别为40.5、48.8、51.8；对同题新增轨迹、评判、提炼与后续测试分别计费。轨迹自评依据任务与轨迹，正式测试结果由基准评测器给出。v2为实际阅读的作者稿，会议身份来自ICLR2026官方目录和对应页面。</p>
+<h3 id="ace">ACE</h3>
+<p>Generator生成轨迹，Reflector提炼成功/失败洞见，Curator产出条目级delta，由确定性逻辑合并；grow-and-refine以语义嵌入去重，可主动或超窗再整理。保持任务模型权重，主要设置三角色采用同一非thinking DeepSeekV3.1，避免强教师知识转移混入。</p>
+<p>AppWorld正常/挑战TGC与SGC；金融FiNER/Formula，另DDXPlus/BIRD-SQL。离线用训练集，在线先预测后按同一打乱测试顺序更新；反思/离线epoch上限5。</p>
+<p>AppWorld四列均值基线42.4，离线有GT59.4/无GT57.2，纯在线56.1/离线预热在线59.5。对GEPA的离线适配延迟53,898→9,517秒；GPT-5.1后端缓存命中91.8%。</p>
+<p>不保证所有上下文越长越好，任务需有效反馈；纯对抗反思可使结果降到基线以下。无GT仍有执行反馈。适配延迟/rollout减少不是所有线上任务总成本；缓存价格与部署实现相关。字段和计数使更新可查，但不自动验证策略真值。</p>
+<h3 id="evomas">EvoMAS</h3>
+<p>元模型选择、单类组件变异、拓扑继承/属性交叉与轨迹经验整理；LLM judge代理与费用惩罚共同选择配置。</p>
+<p>BBEH/BBEH-Mini、WorkBench、SWE-Bench Lite/Verified。</p>
+<p>Claude3.5 SWE-Verified同约29M token42.7 vs循环33.6；Best-of-10约40M达37.8。</p>
+<p>跨查询顺序和共享状态影响结果；固定Claude3.5 BBEH44.5低于EvoAgent48.2；SWE-Lite固定Qwen480B57.6高于动态52.9。29M不是廉价单次推理。</p>
+<h3 id="evocf">EvoCF</h3>
+<p>跨trial转移记忆保存观察/联合动作及效果、前置条件、失败注释；SwapAgent/插入/删除/换对象生成反事实计划，检索已观察后继与规则排序，不使用可执行前向世界模型。</p>
+<p>MAP-THOR/AI2-THOR家务协作；符号规则跨两个目标任务注入。</p>
+<p>2agent SR .84 vs LLaMAR .72，步数18.69 vs20.63；4agent SR .82、Balance .74，低于3agent .87/.81。附录总时间269.76s vs166.43s、token47.82K vs35.65K，不能称更快。</p>
+<p>更少步数不等更低延迟；检索K10降至.82。跨trial记忆与运行顺序影响泛化，少量规则转移案例不等普遍迁移。附录总token与逐模块数不宜混算成同一分母。</p>
+<h3 id="evolved-constitutions">Evolved Constitutions</h3>
+<p>六agent分两队，在部分可见6×6世界采集资源与建造；OpenEvolve三岛、MAP-Elites及规则交叉变异优化自然语言constitution。</p>
+<p>资源博弈网格；生产率、存活、冲突的预设稳定性目标。</p>
+<p>演化规则S=.556±.008、生产率91%，HHH S=.249/生产率30%；存活率均为33%。</p>
+<p>33%存活上限来自淘汰规则，不能当更安全的证据；分数权重体现设计选择。oneshot规约用不同元模型，有限网格不证明现实社会规范最优。</p>
+</main></body></html>

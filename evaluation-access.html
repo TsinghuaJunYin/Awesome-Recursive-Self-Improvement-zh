@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Awesome Recursive Self-Improvement</title><style>body{margin:0;color:#1f2328;font:16px/1.65 system-ui,sans-serif}main{max-width:1160px;margin:24px auto;padding:24px}h1,h2{border-bottom:1px solid #d1d9e0}a{color:#0969da}table{border-collapse:collapse;display:block;overflow:auto}th,td{border:1px solid #d1d9e0;padding:8px 12px}tr:nth-child(2n){background:#f6f8fa}</style><style id="paper-figure-theme">
+:root{--fg:#202124;--blue:#0969DA;--soft:#fff}body{background:#fff!important;color:#202124!important}main{max-width:1060px;margin:32px auto 60px;padding:28px 42px;border:0!important;border-radius:0!important;box-shadow:none!important;background:#fff!important}h1,h2,h3,h4,h5,h6{color:#202124!important;border:0!important;box-shadow:none!important}a,a:visited,a strong,a b{color:#0969DA!important}p,li,small,.muted,.venue,.summary,.notes,.method-name,.group-count,.group-intro,.lead,.result{color:#202124}figure.paper-figure{display:block;margin:32px 0;padding:0;border:0!important;border-radius:0!important;box-shadow:none!important;background:transparent!important;break-inside:avoid}figure.paper-figure img{display:block;max-width:100%;width:auto;height:auto;margin:0 auto;border:0!important;border-radius:0!important;box-shadow:none!important;background:transparent!important}.figure-caption{font-size:14px;line-height:1.8;margin:14px 0 6px}.figure-credit{font-size:12px;margin:0 0 26px}.figure-credit a{color:#0969DA}.research-resources{margin:24px 0;font-size:14px;padding:0;border:0;background:transparent}.filter,.toolbar,.no-result,blockquote,.footer,.entry,.paper-group h3{border:0!important;border-radius:0!important;box-shadow:none!important;background:transparent!important}.filter{padding:0}blockquote{padding-left:0}code{background:transparent;border:0;border-radius:0}h1,h2{padding-bottom:0}.badge b,.badge span{background:transparent!important;color:#202124!important}.badge{border-radius:0}table{border-collapse:collapse}th,td{border-color:#d1d9e0}tr:nth-child(even){background:#fff}@media(max-width:700px){main{margin:0;padding:24px 18px;max-width:100%}.paper-figure{margin:26px 0}img{max-width:100%}.toolbar{max-width:100%}input,select{max-width:100%}}
+</style></head><body><main><p><a href="README.html">返回论文目录</a></p>
+<h1 id="评价权限与接受规则">评价权限与接受规则</h1>
+<p><a href="README.html">专题主页</a> · <a href="verification-comparison.html">评价比较</a> · <a href="paper-notes.html">方法证据</a></p>
+<p>“验证器不变”“没有标签”“通过门控”和“独立终评”分别描述不同条件。下表按对应版本的实际权限解释，不构成统一可靠性排名。评价器可能固定但被反复查询，验证器也可能可变但由受保护参考集约束。</p>
+<table>
+<thead>
+<tr>
+  <th>工作与版本</th>
+  <th>修改和可见信息</th>
+  <th>什么决定继承/保留</th>
+  <th>独立评价与边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="https://arxiv.org/abs/2310.02304v3">STOP v3</a>，§4—5</td>
+  <td>改调用固定模型的代码优化器，收到下游聚合meta-utility</td>
+  <td>下游程序效用指导候选选择</td>
+  <td>20元训练/50测试LPN及五新任务；选中改进器迁移不等所有后代平均</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2603.19461v2">Hyperagents v2</a>，§3—5/附录D</td>
+  <td>任务与meta代码可写，主父选择/档案规则固定</td>
+  <td>分阶段评价与档案；验证挑选任务agent</td>
+  <td>五搜索运行，元组件迁移另有重置；未将80轮搜索集得分冒充完整225题</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2606.09498v3">Self-Harness v3</a>，§3.2/4</td>
+  <td>从held-in失败诊断，门控可看两集合分数</td>
+  <td>held-in/held-out均不退且一方提升</td>
+  <td>反复使用的held-out也是选择器反馈，未见第三盲测</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2610.02975v2">CISE v2</a>，§3—4</td>
+  <td>固定代理与历史奖励，适应性改假设及校准表示</td>
+  <td>整个预测区间落在可行域</td>
+  <td>实验/DFT事后真值仍有FP；定理校准前提不等任意适应性保证</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2505.03335v3">AZR v3</a>，§3/4</td>
+  <td>共享策略提出/解答程序任务，执行器反馈</td>
+  <td>格式、代码任务有效性与可解难度奖励</td>
+  <td>外部代码/数学基准；zero仅排除人工RL题库/标签</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2508.05004v4">R-Zero v4</a>，§2—4</td>
+  <td>双模型互供课程，十次回答多数伪标签</td>
+  <td>一致性/难度过滤与固定RL</td>
+  <td>多数不是真值，独立基准见后期崩塌，表1/3不同终点分别引用</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2609.12459v1">EvoRS v1</a>，§4—6</td>
+  <td>固定设计模型读取on-policy响应/奖励图轨迹</td>
+  <td>匹配响应回放、组内可区分等条件</td>
+  <td>外部三judge终评；共享偏差与额外设计费用仍在</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2608.19880v1">EnvHarness v1</a>，§2—5</td>
+  <td>改环境接口，设计器看训练rollout</td>
+  <td>新rollout检验包装有效性；课程供技能或RL</td>
+  <td>底层原验证器不等复合任务语义不变；ALF权重RL的OOD下降</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2611.31117v2">Self-Upgrading v2</a>，§3/4</td>
+  <td>可直接写开放权重，读训练和确认任务</td>
+  <td>夜间确认后留下一处秩一编辑</td>
+  <td>48配对执行种子非48独立编辑搜索；人类调整确认协议须注明</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2611.01736v1">RSI-Env v1</a>，§3/4</td>
+  <td>模型、harness、研究状态可写；正式分数权限分设置</td>
+  <td>Host仅验版本有效和可执行，不保证性能增益</td>
+  <td>目标增益及其他能力损失并存；保护Host不等统计改进门控</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2610.26770v2">HarnessPro v2</a>，§3—5</td>
+  <td>从任务描述与初始轨迹生成测试，不用官方答案搜索</td>
+  <td>代理测试不低初始且非Pareto劣势</td>
+  <td>最终官方测试；执行费账不含完整优化/验证投入，部分模式更贵</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2610.32813v3">HarnessMinusMinus v3</a>，§5.6/附录A/H</td>
+  <td>人工八轮与工业自主提案分开；执行图守卫核收据</td>
+  <td>工业受保护验证拒绝两个提案，保留种子</td>
+  <td>负结果保留；同种子再次执行差异不等改进；守卫证书不保证语义正确</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2611.10787v1">TRUST v1</a>，§3—7/附录G</td>
+  <td>重复验证反馈可供下轮，当前轮预算须验证前分配</td>
+  <td>e值过阈，容忍ε内损失；q管超损失接受比例</td>
+  <td>300终评只报告；β须覆盖条件重用偏差，ε不是0</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2610.17609v1">UCoE v1</a>，§3/附录D.5</td>
+  <td>固定模型合成准则/修订；更大冻结模型参与发现，终judge不反馈</td>
+  <td>单修订按奖励差接受；验证器按最弱家族和来源分离对比门控</td>
+  <td>附D.5每检查点新来源；相对偏好不是正确率，在线状态与冻结产物转移分开</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2610.11464v1">Double Ratchet v1</a>，§3—5</td>
+  <td>验证器可变，十项dev锚固定；验证器不见锁定锚</td>
+  <td>锚/validity门控与技能回滚；技能回滚访问锁定测试</td>
+  <td>不是从未触碰的第三测试；技能涨分不能认证验证器，外审提示事后改动需标明</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2605.27276v2">SIA v2</a>，§5—8</td>
+  <td>固定反馈agent看同一验证器成绩并选择代码/LoRA</td>
+  <td>最佳阶段对比，LawBench名义test提供RL奖励</td>
+  <td>不把913题当独立终评；未见同预算weight-only/随机切换的完整因果对照</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2607.05297v1">MetaSkill-Evolve v1</a>，§3/4</td>
+  <td>可写任务/元技能，角色连线/日程固定</td>
+  <td>验证严格提升才可作父，失败节点仅检索灵感</td>
+  <td>test独立但无多搜索方差；H扫与单层基线改变其他预算因素</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2612.06167v1">Waiting for Gödel v1</a>，§3/4</td>
+  <td>初始/演化editor同target和外给历史/预算</td>
+  <td>演化按任务与editor优势选父，最终按后代分选editor</td>
+  <td>最终交叉仍用验证任务，三次编辑非三次搜索；补起点信息可改变消融结论</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2606.26294v3">RQGM v3</a>，§3—5/附录C/D/G</td>
+  <td>多角色可改，固定锚或无锚分别设定，train可见/val选择/test不回馈</td>
+  <td>epoch切换清旧效用统计并重评分；同分保留旧者</td>
+  <td>跨epoch最优仅在固定锚角色可比；grader点估计与真实独立质量分开</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2605.31433v1">SCOPE v1</a>，§3—5/附录E/F</td>
+  <td>Challenger/Solver训练，初始self-judge冻结，外部文档落地</td>
+  <td>问题质量和难度过滤、长度惩罚；三轮角色训练</td>
+  <td>冻结同族judge非独立真值；最终轮不必每项最优，无独立训练方差</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2611.18856v2">SIM v2</a>，§3/4/附录C</td>
+  <td>固定优化流程继承源任务经验，同harness做记忆对照</td>
+  <td>候选反馈更新经验；后续任务相同搜索日程</td>
+  <td>编码十源run配对可重复，其他域不能借该区间；记忆token另计</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2609.24663v1">EvoPathBench v1</a>，§3/4/附录B/C</td>
+  <td>mem/skills/rules可写，独立探针只读不供更新器</td>
+  <td>六冻结产物检查点，baseline与state-off控制</td>
+  <td>半合成流；平均收益不消除路径损失，规则反转需多重校正</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2606.17546v1">SEAGym v1</a>，§3/4/附录B—D</td>
+  <td>80train、35val、55ID、80OOD；更新器原生不读val</td>
+  <td>框架不执行接受/回滚；报告可选最佳val检查点</td>
+  <td>val非从未看过的终评；训练坍塌/跨后端负迁移同报，单轨迹非方差</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2611.01747v1">OMCE v1</a>，§3/4/附录G/H</td>
+  <td>固定LLM，bandit选记忆动作，任务后含失败也写入</td>
+  <td>当前动作反馈学习；无容量/淘汰上限，最多四尝试</td>
+  <td>OSR与CSR分开；同记忆换路由、冻结控制器有边界，费用排除评测judge</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.colm.cc/paper_files/paper/2026/hash/54c67d3db2df24a31cf045525f9460b9-Abstract-Conference.html">VCE COLM终稿</a>，§3/4及附B/C</td>
+  <td>prompt/solution同模型训练，反思看正确答案；终评不以答案选解</td>
+  <td>固定RL奖励/KL，无独立能力接受/回滚</td>
+  <td>自生成非无标签；固定base换提示可诊断提示能力，推理采样非训练重复</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2609.33398v1">COEVO v1</a>，§3/附A.4/C</td>
+  <td>五步权重RL后冻checkpoint，候选与原提示都在最新训练批重测</td>
+  <td>八提示候选按方向最佳，接口/奖励不改</td>
+  <td>历史均值混策略版本；非独立验证，dev选checkpoint与test分开</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2609.17523v1">ScienceBuddy v1</a>，§4/7</td>
+  <td>模拟器见私有verdict给受限回复，解释器不见答案；编辑器看公开trace/摘要</td>
+  <td>三cycle独立val选harness；单独固定模型案例adapt选/val只报告</td>
+  <td>诊断三值不代RL trajectory reward；源码3步/30RL不同论文10步/20RL</td>
+</tr>
+<tr>
+  <td><a href="https://proceedings.colm.cc/paper_files/paper/2026/hash/96ea61ab9092264dd2d12a41685eb051-Abstract-Conference.html">EvoSkillBank终稿</a>，§3—5/附B</td>
+  <td>初库GPT4o后Qwen演化；同基准heldout query子集重复验更新</td>
+  <td>提升或容忍内退化接受，否则回滚</td>
+  <td>容忍/样本数不明，无明确独立第三终评；15轮趋稳非无限成长</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2610.14515v1">SEPM v1</a>，§4/附B.5/C</td>
+  <td>同gpt5-mini管理/执行/judge；空库后按任务序列持续更新</td>
+  <td>所有记录trial含失败，净效用非负且多个门控；最低1trial</td>
+  <td>因果置信/风险为供给分数，连续流单seed非冻结外推；当前README另版本</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2609.38372v3">多任务自改harness v3</a>，§3/4/附F/G/L</td>
+  <td>五域train提供完整运行记录，heldout不演化；阶段二Claw变训练域</td>
+  <td>只做范围/行数/mock运行工程检查，失败修复；无能力门控</td>
+  <td>旧锚覆盖不足会遗忘；任务bootstrap与独立进化run分列，全研究费含评价</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2602.23413">EvoX</a>，§3—5/附B</td>
+  <td>策略见历史分数/种群描述，GPT5元生成固定；100次含策略及重试</td>
+  <td>功能合法门，不是独立质量验收</td>
+  <td>条件化有负例；三独立搜索run，平均美元不支持全任务三倍节约</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2611.27116v1">CoEvoBench</a>，§3—5/附10—19</td>
+  <td>selection仅聚合，test最后；22/75确认越权</td>
+  <td>主协议违规训练重置权重保harness，严格全重置另报</td>
+  <td>不能称全洁净；$100教师额度另加研究者API与GPU</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2603.17187v1">MetaClaw</a>，§3—4/算法1</td>
+  <td>支持失败出技能，后续当前代际成功query可训练</td>
+  <td>换代清空旧buffer，无独立无害门</td>
+  <td>多版本正文歧义按算法分列；934模拟题非自然用户封存测试</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2602.08234v2">SkillRL</a>，§3—4/附D</td>
+  <td>o3出技能、验证失败扩库；同策略教师另消融</td>
+  <td>固定技能/GRPO更新，验证非封存终评</td>
+  <td>弱基模教师贡献大；复用既有阅读不算新首次精读</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2610.33539v1">CoEvolve</a>，§3—4/附E/F</td>
+  <td>同前缀删角色后续跑，训练与终评骨干不同</td>
+  <td>四技能候选下一轮延迟使用后晋升</td>
+  <td>非独立统计门，整体后缀干预与反事实额外费分列</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2601.03509">PSN</a>，§3—4/附L—P</td>
+  <td>失败trace修补/旧任务回归，LLM权重固定</td>
+  <td>重构预检，最近三任务下降超20%回滚</td>
+  <td>局部容忍非保全旧任务；健康量仅诊断，知识勘误需单独归因</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2611.29513v1">SELFWRITE</a>，§3—5/附B</td>
+  <td>可读screen/train金标，gate只见旧统计/ID，test不回流</td>
+  <td>每代八候选选最高严格正paired gain，rank/norm限</td>
+  <td>CI不参与通过阈值，反复门控未做多重校正；无冻结编辑器对照</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2603.18620v1">LSE</a>，§3—4/附A</td>
+  <td>每域50题D×8生成反复用UCB，报25轮最高</td>
+  <td>固定树搜索回溯，不是独立第三终评验收</td>
+  <td>编辑器可学习不等部署时自改；200数据生成run不同最终训练seed</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2608.24735v2">Metaⁿ</a>，§2—3/附C/G</td>
+  <td>固定Ω看跨题旧trace/层代码；archive按题取最好</td>
+  <td>工程检查、patience；冻结旧trace使consolidation单调</td>
+  <td>保存历史best不保新任务无退化；ARCdev、AE不同题池与seed例外分列</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2610.32026v1">RSI-Opt</a>，§3—5/附A</td>
+  <td>100/101演化，102/103选择，200—202终报；heldout直接误读排两策略</td>
+  <td>syntax/接口门、run内异常回滚，无能力门</td>
+  <td>archive摘要间接暴露未排；同机会不等全费，同seed新run不等新任务</td>
+</tr>
+<tr>
+  <td><a href="https://arxiv.org/abs/2607.07993">HSP</a>，§3—4/附A</td>
+  <td>span暖启、Hotpot金答案别名/NER过滤，自动贴合成标签</td>
+  <td>规则gate与空泛惩罚，不是独立语义真值</td>
+  <td>人工质量只10题；同detector RL量未含生成与筛选全账，第三轮分域可退</td>
+</tr>
+</tbody>
+</table>
+<p>可执行性检查针对接口有效；预测区间和统计检验依赖数据/适应性假设；独立最终测试针对特定分布泛化；元组件重置针对收益归因。以上条件可以互补，但不能用一个“verified”标签替代。</p>
+<span hidden id="top"></span></main></body></html>
